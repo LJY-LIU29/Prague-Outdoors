@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Markets &amp; Services — Prague Outdoors</title>
+  <meta name="description" content="Support local Prague markets, regional farm producers, and outdoor services beyond the historic tourist core.">
+  <link rel="canonical" href="https://prague-outdoors.example/local.html">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Local Markets &amp; Services — Prague Outdoors">
+  <meta property="og:description" content="Explore Holešovice Market Hall 22, Karlín Christmas Market, outdoor equipment hire, and local Prague producers.">
+  <meta property="og:url" content="https://prague-outdoors.example/local.html">
+  <meta property="og:image" content="https://prague-outdoors.example/assets/images/place-ladronka-1200.webp">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Local Prague Markets and Outdoor Services",
+    "description": "Directory of regional markets, outdoor equipment hire, and local producer resources in Prague.",
+    "url": "https://prague-outdoors.example/local.html"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="notice-bar">
+      <p>Notice: This website was created by students and is used for teaching purposes only (CULS Prague, INFOAN3k / ETE52E).</p>
+    </div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="./assets/logo.svg" alt="" width="40" height="40">
+        <span>
+          Prague Outdoors
+          <span class="brand-sub">Green Prague through the seasons</span>
+        </span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="places.html">Places</a></li>
+          <li><a class="nav-link" href="trails.html">Walks</a></li>
+          <li><a class="nav-link" href="seasons.html">Seasons</a></li>
+          <li><a class="nav-link" href="events.html">Events</a></li>
+          <li><a class="nav-link" href="local.html" aria-current="page">Local</a></li>
+          <li><a class="nav-link" href="transport.html">Transport</a></li>
+          <li><a class="nav-link" href="plan.html">Plan visit</a></li>
+          <li><a class="nav-link" href="sources.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Local</li>
+        </ol>
+      </nav>
+
+      <h1>Local markets &amp; outdoor services</h1>
+      <p>Pair your walk with regional food halls, neighbourhood seasonal markets, and outdoor recreation stops that keep visitor spending inside local Prague districts.</p>
+
+      <section class="section" aria-labelledby="heading-highlights">
+        <h2 id="heading-highlights">Featured markets &amp; outdoor services</h2>
+        <div class="grid-two">
+          <article class="card">
+            <div class="card-media">
+              <img src="./assets/images/season-winter-800.webp" srcset="./assets/images/season-winter-400.webp 400w, ./assets/images/season-winter-800.webp 800w, ./assets/images/season-winter-1200.webp 1200w" sizes="(max-width: 767px) 92vw, 46vw" width="1200" height="800" loading="lazy" alt="Festive outdoor market stall with warm glowing lights">
+            </div>
+            <div class="card-body">
+              <span class="tag">Markets</span>
+              <h3>Holešovice Hall 22 &amp; Karlín Market</h3>
+              <p>Hall 22 in Holešovice operates year-round for regional vegetables, honey, and baked goods, while Karlín hosts weekend seasonal and Advent markets away from Old Town crowds <a class="cite-link" href="sources.html#src-9">[9]</a>.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="./assets/images/place-ladronka-800.webp" srcset="./assets/images/place-ladronka-400.webp 400w, ./assets/images/place-ladronka-800.webp 800w, ./assets/images/place-ladronka-1200.webp 1200w" sizes="(max-width: 767px) 92vw, 46vw" width="1200" height="800" loading="lazy" alt="Paved recreation path through green Park Ladronka">
+            </div>
+            <div class="card-body">
+              <span class="tag">Outdoor Services</span>
+              <h3>Equipment hire &amp; Troja valley services</h3>
+              <p>Rent inline skates along Ladronka's 4.2 km track or combine the Vltava bike trail with Zoo Praha and the neighbouring Botanical Garden in Troja <a class="cite-link" href="sources.html#src-7">[7]</a> <a class="cite-link" href="sources.html#src-8">[8]</a>.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="heading-directory">
+        <h2 id="heading-directory">Producer &amp; service directory (JSON data)</h2>
+        <div id="producer-status" class="state-banner state-banner--loading" aria-live="polite">
+          Loading local producer &amp; market directory...
+        </div>
+        <div id="producer-directory" class="grid-two"></div>
+      </section>
+
+      <section class="section section-alt" style="padding: 1.5rem; border-radius: 10px;" aria-labelledby="heading-for-producers">
+        <h2 id="heading-for-producers">For local producers</h2>
+        <p>Are you a local grower, artisan market organiser, or outdoor rental operator in Prague? Submit your details so we can include your service once server storage is enabled next semester.</p>
+        <p style="margin-bottom: 0;">
+          <a class="btn btn-primary" href="plan.html#contact-form">Apply via contact form</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Prague Outdoors</h2>
+          <p>Green Prague through the seasons — supporting regional development, nature tourism, and local producers across Prague (LAU CZ0100).</p>
+        </div>
+        <div>
+          <h2>Authors</h2>
+          <ul>
+            <li>Lijie Luo</li>
+            <li>Zongyuan Chi</li>
+            <li>Jingyi Liu</li>
+          </ul>
+        </div>
+        <div>
+          <h2>More links</h2>
+          <ul>
+            <li><a href="places.html">All 8 places</a></li>
+            <li><a href="trails.html">Walking routes</a></li>
+            <li><a href="plan.html#contact-form">Contact &amp; suggestions</a></li>
+            <li><a href="sources.html">About &amp; ISO 690 sources</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Student project — Czech University of Life Sciences Prague (Winter Semester 2026/27). Teaching purposes only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+  <script type="module" src="./js/local.js"></script>
+</body>
+</html>

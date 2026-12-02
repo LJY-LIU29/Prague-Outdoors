@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walks — Prague Outdoors</title>
+  <meta name="description" content="Compare four marked Prague walking routes by distance, duration, difficulty, surface, and public transport access.">
+  <link rel="canonical" href="https://prague-outdoors.example/trails.html">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Walks — Prague Outdoors">
+  <meta property="og:description" content="Compare four Prague nature walks: Nový hrad loop, Petřín Hill, Prokopské údolí, and Kampa river walk.">
+  <meta property="og:url" content="https://prague-outdoors.example/trails.html">
+  <meta property="og:image" content="https://prague-outdoors.example/assets/images/place-kunraticky-1200.webp">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Prague Walking Routes",
+    "description": "Comparison table and detailed cards for four accessible walking routes in Prague.",
+    "url": "https://prague-outdoors.example/trails.html"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="notice-bar">
+      <p>Notice: This website was created by students and is used for teaching purposes only (CULS Prague, INFOAN3k / ETE52E).</p>
+    </div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="./assets/logo.svg" alt="" width="40" height="40">
+        <span>
+          Prague Outdoors
+          <span class="brand-sub">Green Prague through the seasons</span>
+        </span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="places.html">Places</a></li>
+          <li><a class="nav-link" href="trails.html" aria-current="page">Walks</a></li>
+          <li><a class="nav-link" href="seasons.html">Seasons</a></li>
+          <li><a class="nav-link" href="events.html">Events</a></li>
+          <li><a class="nav-link" href="local.html">Local</a></li>
+          <li><a class="nav-link" href="transport.html">Transport</a></li>
+          <li><a class="nav-link" href="plan.html">Plan visit</a></li>
+          <li><a class="nav-link" href="sources.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Walks</li>
+        </ol>
+      </nav>
+
+      <h1>Walks</h1>
+      <p>Compare four Prague nature walks by distance, elevation, surface, and nearest transit stop. On narrow screens, the comparison table scrolls inside its own box.</p>
+
+      <section class="section" aria-labelledby="heading-table">
+        <h2 id="heading-table">Routes at a glance</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Walking routes comparison table">
+          <table class="data-table">
+            <caption>Walking routes</caption>
+            <thead>
+              <tr>
+                <th scope="col">Route</th>
+                <th scope="col">Area</th>
+                <th scope="col">Distance</th>
+                <th scope="col">Time</th>
+                <th scope="col">Difficulty</th>
+                <th scope="col">Transit start</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Nový hrad loop</th>
+                <td>Kunratický les</td>
+                <td>5.2 km</td>
+                <td>1.5 h</td>
+                <td>Easy–Moderate</td>
+                <td>Metro C – Roztyly</td>
+              </tr>
+              <tr>
+                <th scope="row">Up Petřín hill</th>
+                <td>Petřín (Prague 1/5)</td>
+                <td>3.4 km</td>
+                <td>1.2 h</td>
+                <td>Moderate (climb)</td>
+                <td>Tram 9, 12, 22 – Újezd</td>
+              </tr>
+              <tr>
+                <th scope="row">Prokopské údolí</th>
+                <td>Děvín &amp; Valley</td>
+                <td>6.0 km</td>
+                <td>2.0 h</td>
+                <td>Easy / Moderate</td>
+                <td>Metro B – Jinonice / S6</td>
+              </tr>
+              <tr>
+                <th scope="row">River walk Kampa – Charles Bridge</th>
+                <td>Malá Strana &amp; Vltava</td>
+                <td>2.6 km</td>
+                <td>50 min</td>
+                <td>Easy (step-free)</td>
+                <td>Tram 12, 22 – Hellichova</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="heading-details">
+        <h2 id="heading-details">Route details</h2>
+        <div class="grid-two">
+          <article class="card">
+            <div class="card-body">
+              <span class="tag">Forest · 5.2 km</span>
+              <h3>Nový hrad loop</h3>
+              <p>Starts steps from Roztyly Metro C station, follows the Kunratice brook on packed gravel, and loops past the medieval Nový hrad ruin promontory <a class="cite-link" href="sources.html#src-3">[3]</a>.</p>
+              <div class="card-actions">
+                <a href="places.html#kunraticky">Place profile</a>
+                <a href="transport.html">Transit details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="tag">Hill · 3.4 km</span>
+              <h3>Up Petřín hill</h3>
+              <p>Climbs gently through Seminary Garden orchards to Petřín Lookout Tower and returns past Strahov terraces with continuous city views <a class="cite-link" href="sources.html#src-2">[2]</a>.</p>
+              <div class="card-actions">
+                <a href="places.html#petrin">Place profile</a>
+                <a href="transport.html">Transit details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="tag">Valley · 6.0 km</span>
+              <h3>Prokopské údolí</h3>
+              <p>Walks past the Hlubočepy quarry lake along an accessible paved floor, with an optional ridge detour up to Děvín steppe meadow <a class="cite-link" href="sources.html#src-6">[6]</a>.</p>
+              <div class="card-actions">
+                <a href="places.html#prokopske">Place profile</a>
+                <a href="transport.html">Transit details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="tag">River · 2.6 km</span>
+              <h3>River walk Kampa – Charles Bridge</h3>
+              <p>A level, stroller-friendly loop linking Kampa Park, the Čertovka mill wheel, Střelecký Island, and the Charles Bridge riverbank <a class="cite-link" href="sources.html#src-5">[5]</a>.</p>
+              <div class="card-actions">
+                <a href="places.html#kampa">Place profile</a>
+                <a href="transport.html">Transit details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="heading-safety">
+        <h2 id="heading-safety">Before you go</h2>
+        <div class="accordion-list">
+          <details class="accordion-item" open>
+            <summary>Footwear and trail surfaces</summary>
+            <div class="accordion-content">
+              <p>Forest trails in Kunratický les and limestone paths near Děvín can be muddy or slippery after rain. Wear closed shoes with grippy soles; Kampa and Ladronka remain paved year-round.</p>
+            </div>
+          </details>
+          <details class="accordion-item">
+            <summary>Czech trail blazes and orientation</summary>
+            <div class="accordion-content">
+              <p>Look for painted rectangular trail markers (three horizontal stripes: white–colour–white) on trees and signposts. Do not leave marked paths inside protected nature reserves such as Prokopské údolí <a class="cite-link" href="sources.html#src-6">[6]</a>.</p>
+            </div>
+          </details>
+          <details class="accordion-item">
+            <summary>Seasonal safety and ticks (spring–autumn)</summary>
+            <div class="accordion-content">
+              <p>Ticks are active in tall grass and woodlands from April to October. Stay on main paths, use repellent if stepping into meadows, and carry drinking water in summer.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Prague Outdoors</h2>
+          <p>Green Prague through the seasons — supporting regional development, nature tourism, and local producers across Prague (LAU CZ0100).</p>
+        </div>
+        <div>
+          <h2>Authors</h2>
+          <ul>
+            <li>Lijie Luo</li>
+            <li>Zongyuan Chi</li>
+            <li>Jingyi Liu</li>
+          </ul>
+        </div>
+        <div>
+          <h2>More links</h2>
+          <ul>
+            <li><a href="places.html">All 8 places</a></li>
+            <li><a href="trails.html">Walking routes</a></li>
+            <li><a href="plan.html#contact-form">Contact &amp; suggestions</a></li>
+            <li><a href="sources.html">About &amp; ISO 690 sources</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Student project — Czech University of Life Sciences Prague (Winter Semester 2026/27). Teaching purposes only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

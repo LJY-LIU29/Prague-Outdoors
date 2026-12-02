@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan your visit — Prague Outdoors</title>
+  <meta name="description" content="Check nearest Prague metro stations, API-ready map and weather previews, practical visitor tips, and contact the Prague Outdoors team.">
+  <link rel="canonical" href="https://prague-outdoors.example/plan.html">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Plan your visit — Prague Outdoors">
+  <meta property="og:description" content="Metro directions, API-ready map and weather placeholders, and validated contact form for visitors and local producers.">
+  <meta property="og:url" content="https://prague-outdoors.example/plan.html">
+  <meta property="og:image" content="https://prague-outdoors.example/assets/images/hero-prague-1200.webp">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Plan Your Visit & Contact Prague Outdoors",
+    "description": "Metro table, third-party API placeholders for map and weather, and validated contact form.",
+    "url": "https://prague-outdoors.example/plan.html"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="notice-bar">
+      <p>Notice: This website was created by students and is used for teaching purposes only (CULS Prague, INFOAN3k / ETE52E).</p>
+    </div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="./assets/logo.svg" alt="" width="40" height="40">
+        <span>
+          Prague Outdoors
+          <span class="brand-sub">Green Prague through the seasons</span>
+        </span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="places.html">Places</a></li>
+          <li><a class="nav-link" href="trails.html">Walks</a></li>
+          <li><a class="nav-link" href="seasons.html">Seasons</a></li>
+          <li><a class="nav-link" href="events.html">Events</a></li>
+          <li><a class="nav-link" href="local.html">Local</a></li>
+          <li><a class="nav-link" href="transport.html">Transport</a></li>
+          <li><a class="nav-link" href="plan.html" aria-current="page">Plan visit</a></li>
+          <li><a class="nav-link" href="sources.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Plan your visit</li>
+        </ol>
+      </nav>
+
+      <h1>Plan your visit</h1>
+      <p>Check key metro hubs, preview our API-ready map and weather integrations, or send a question, event tip, or local service listing to the team.</p>
+
+      <section class="section plan-layout" aria-label="Transit tips and API placeholders">
+        <div>
+          <h2>Getting there</h2>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Nearest metro stations table">
+            <table class="data-table">
+              <caption>Nearest metro stations</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Metro Line</th>
+                  <th scope="col">Key Station</th>
+                  <th scope="col">Green Area Reached</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Line A (Green)</th>
+                  <td>Malostranská</td>
+                  <td>Kampa, Charles Bridge, Petřín tram link</td>
+                </tr>
+                <tr>
+                  <th scope="row">Line B (Yellow)</th>
+                  <td>Jinonice</td>
+                  <td>Děvín &amp; Prokopské údolí</td>
+                </tr>
+                <tr>
+                  <th scope="row">Line C (Red)</th>
+                  <td>Vyšehrad / Roztyly</td>
+                  <td>Vyšehrad ramparts &amp; Kunratický les</td>
+                </tr>
+                <tr>
+                  <th scope="row">Line C (Red)</th>
+                  <td>Nádraží Holešovice</td>
+                  <td>Bus 112 to Zoo Praha (Troja)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Good to know</h2>
+          <ul>
+            <li><strong>One ticket for all:</strong> Standard 30-minute or 90-minute PID tickets cover metro, trams, buses, and urban trains (S-lines) within Prague.</li>
+            <li><strong>Language-friendly signs:</strong> Metro stations and trailhead boards show clear icons and Czech place names that match this guide.</li>
+            <li><strong>Respect reserves:</strong> Keep to marked paths in Prokopské údolí and carry out all waste from forests <a class="cite-link" href="sources.html#src-3">[3]</a> <a class="cite-link" href="sources.html#src-6">[6]</a>.</li>
+          </ul>
+        </div>
+
+        <aside aria-labelledby="heading-map-weather">
+          <h2 id="heading-map-weather">Map and weather</h2>
+          <div class="toolbar-inline">
+            <button id="reload-api-preview" class="btn btn-secondary" type="button">Reload API preview</button>
+            <button id="simulate-api-error" class="btn btn-secondary" type="button">Simulate API error</button>
+          </div>
+
+          <div class="api-box">
+            <h3>Map (API, next semester)</h3>
+            <div id="map-widget" aria-live="polite">
+              <p class="small-note">Loading map coordinate preview...</p>
+            </div>
+          </div>
+
+          <div class="api-box">
+            <h3>Weather (API, next semester)</h3>
+            <div id="weather-widget" aria-live="polite">
+              <p class="small-note">Loading weather preview...</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section" aria-labelledby="heading-contact">
+        <h2 id="heading-contact">Contact the project team</h2>
+        <p>Have a trail update, seasonal event, or local market suggestion? Required fields are marked with an asterisk (*).</p>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-field">
+            <label for="contact-name">Name *</label>
+            <input id="contact-name" name="name" class="form-control" type="text" autocomplete="name" required aria-describedby="err-name">
+            <span id="err-name" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-email">E-mail *</label>
+            <input id="contact-email" name="email" class="form-control" type="email" autocomplete="email" required aria-describedby="err-email">
+            <span id="err-email" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-topic">Topic *</label>
+            <select id="contact-topic" name="topic" class="form-control" required aria-describedby="err-topic">
+              <option value="">-- Choose a topic --</option>
+              <option value="visitor-question">Visitor question</option>
+              <option value="suggest-event">Suggest an outdoor event</option>
+              <option value="local-producer">List a local producer or service</option>
+              <option value="trail-feedback">Trail or accessibility feedback</option>
+            </select>
+            <span id="err-topic" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message">Message *</label>
+            <textarea id="contact-message" name="message" class="form-control" rows="5" required aria-describedby="err-message"></textarea>
+            <span id="err-message" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-checkbox">
+            <input id="contact-consent" name="consent" type="checkbox" required aria-describedby="err-consent">
+            <label for="contact-consent">
+              I understand this is a student front-end demo; data is validated and formatted as JSON without storing personal records. *
+              <span id="err-consent" class="field-error" aria-live="polite"></span>
+            </label>
+          </div>
+
+          <div class="form-checkbox">
+            <input id="simulate-submit-error" type="checkbox">
+            <label for="simulate-submit-error" class="small-note">
+              Testing option: simulate a server error response on submit
+            </label>
+          </div>
+
+          <div class="btn-group">
+            <button id="contact-submit" class="btn btn-primary" type="submit">Send message</button>
+          </div>
+
+          <div id="form-status" class="live-status" aria-live="polite" style="margin-top: 1rem;"></div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Prague Outdoors</h2>
+          <p>Green Prague through the seasons — supporting regional development, nature tourism, and local producers across Prague (LAU CZ0100).</p>
+        </div>
+        <div>
+          <h2>Authors</h2>
+          <ul>
+            <li>Lijie Luo</li>
+            <li>Zongyuan Chi</li>
+            <li>Jingyi Liu</li>
+          </ul>
+        </div>
+        <div>
+          <h2>More links</h2>
+          <ul>
+            <li><a href="places.html">All 8 places</a></li>
+            <li><a href="trails.html">Walking routes</a></li>
+            <li><a href="plan.html#contact-form">Contact &amp; suggestions</a></li>
+            <li><a href="sources.html">About &amp; ISO 690 sources</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Student project — Czech University of Life Sciences Prague (Winter Semester 2026/27). Teaching purposes only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+  <script type="module" src="./js/plan.js"></script>
+</body>
+</html>

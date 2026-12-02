@@ -1,0 +1,44 @@
+{
+  "producers": [
+    {
+      "id": "loc-01",
+      "name": "Holešovice Market – Hall 22",
+      "category": "Farmers' Market",
+      "district": "Prague 7 (Holešovice)",
+      "transport": "Metro C to Vltavská; Tram 1, 12, 14, 25 to Pražská tržnice",
+      "hours": "Mon–Fri 08:00–17:00, Sat 08:00–14:00",
+      "summary": "Indoor year-round vegetable, fruit, honey, and bakery hall supporting Central Bohemian smallholders.",
+      "sourceId": 9
+    },
+    {
+      "id": "loc-02",
+      "name": "Karlín Christmas & Farmers' Markets",
+      "category": "Seasonal Market",
+      "district": "Prague 8 (Karlín)",
+      "transport": "Metro B to Křižíkova or Florenc; Tram 3, 8, 24",
+      "hours": "Seasonal weekends & Advent days",
+      "summary": "Community square market highlighting Czech regional foods, warm drinks, and independent artisans.",
+      "sourceId": 9
+    },
+    {
+      "id": "loc-03",
+      "name": "Ladronka Inline & Recreation Hire",
+      "category": "Outdoor Service",
+      "district": "Prague 6 (Břevnov)",
+      "transport": "Tram 22, 25 to Vypich",
+      "hours": "Spring–Autumn daily (weather permitting)",
+      "summary": "Equipment rental and refreshment stop along the 4.2 km car-free Ladronka park circuit.",
+      "sourceId": 7
+    },
+    {
+      "id": "loc-04",
+      "name": "Vltava Troja Outdoor & Zoo Visitor Services",
+      "category": "Outdoor Service",
+      "district": "Prague 7 (Troja)",
+      "transport": "Metro C to Nádraží Holešovice + Bus 112",
+      "hours": "Daily 09:00–18:00 (seasonal)",
+      "summary": "Family-friendly outdoor valley attractions, bike trail facilities, and seasonal river ferry connections.",
+      "sourceId": 8
+    }
+  ]
+}

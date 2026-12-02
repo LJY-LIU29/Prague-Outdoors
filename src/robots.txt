@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prague-outdoors.example/sitemap.xml

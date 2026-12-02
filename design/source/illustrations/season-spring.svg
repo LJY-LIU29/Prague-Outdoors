@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    
+    <linearGradient id="skySpr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BDE0FE"/>
+      <stop offset="100%" stop-color="#FFF0F5"/>
+    </linearGradient>
+    
+  </defs>
+  
+    <rect width="1200" height="800" fill="url(#skySpr)"/>
+    <circle cx="950" cy="145" r="56" fill="#FFE69A"/>
+    <g transform="translate(310,120) scale(1.2)" opacity="0.8" fill="#FFFFFF"><ellipse cx="0" cy="0" rx="58" ry="22"/><ellipse cx="-32" cy="6" rx="36" ry="16"/><ellipse cx="36" cy="8" rx="34" ry="15"/></g>
+    <path d="M0,490 Q450,390 1200,470 L1200,800 L0,800 Z" fill="#74C69D"/>
+    <path d="M0,610 Q540,540 1200,615 L1200,800 L0,800 Z" fill="#52B788"/>
+    <path d="M220,800 Q540,655 960,575" stroke="#EFE6D5" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <g transform="translate(240,480) scale(1.45)"><path d="M-7,55 Q-2,20 -4,-8 Q-20,-22 -30,-30 M0,10 Q18,-10 28,-22" stroke="#5D4037" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="0" cy="-35" r="42" fill="#F4ACB7"/><circle cx="-30" cy="-18" r="30" fill="#FFCAD4"/><circle cx="30" cy="-18" r="30" fill="#FFCAD4"/><circle cx="-8" cy="-54" r="26" fill="#FFE5EC"/><circle cx="18" cy="-42" r="24" fill="#F4ACB7"/></g>
+    <g transform="translate(510,440) scale(1.15)"><path d="M-7,55 Q-2,20 -4,-8 Q-20,-22 -30,-30 M0,10 Q18,-10 28,-22" stroke="#5D4037" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="0" cy="-35" r="42" fill="#F4ACB7"/><circle cx="-30" cy="-18" r="30" fill="#FFCAD4"/><circle cx="30" cy="-18" r="30" fill="#FFCAD4"/><circle cx="-8" cy="-54" r="26" fill="#FFE5EC"/><circle cx="18" cy="-42" r="24" fill="#F4ACB7"/></g>
+    <g transform="translate(880,465) scale(1.4)"><path d="M-7,55 Q-2,20 -4,-8 Q-20,-22 -30,-30 M0,10 Q18,-10 28,-22" stroke="#5D4037" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="0" cy="-35" r="42" fill="#F4ACB7"/><circle cx="-30" cy="-18" r="30" fill="#FFCAD4"/><circle cx="30" cy="-18" r="30" fill="#FFCAD4"/><circle cx="-8" cy="-54" r="26" fill="#FFE5EC"/><circle cx="18" cy="-42" r="24" fill="#F4ACB7"/></g>
+    <g fill="#FFE5EC">
+      <circle cx="380" cy="640" r="6"/><circle cx="445" cy="685" r="5"/><circle cx="670" cy="620" r="6"/><circle cx="760" cy="690" r="5"/>
+    </g>
+    
+</svg>

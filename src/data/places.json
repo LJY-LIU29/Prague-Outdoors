@@ -1,0 +1,108 @@
+{
+  "places": [
+    {
+      "id": "petrin",
+      "name": "Petřín",
+      "category": "park",
+      "categoryLabel": "Park & Hill",
+      "elevationOrArea": "327 m above sea level",
+      "district": "Prague 1 / Prague 5",
+      "transport": "Tram 9, 12, 15, 20, 22 to Újezd; or tram 22 to Pohořelec.",
+      "bestSeason": "Spring (blossoms) and Autumn",
+      "summary": "A prominent green hill almost entirely covered with interconnected parks, fruit orchards, and panoramic city viewpoints.",
+      "highlights": "Seminary Garden fruit trees, Rose Garden, Mirror Maze, Petřín Lookout Tower.",
+      "sourceId": 2
+    },
+    {
+      "id": "vysehrad",
+      "name": "Vyšehrad",
+      "category": "park",
+      "categoryLabel": "Park & Historic Ridge",
+      "elevationOrArea": "Rocky promontory above the Vltava",
+      "district": "Prague 2",
+      "transport": "Metro C to Vyšehrad (10 min flat walk); or tram 2, 3, 7, 17, 21 to Výtoň.",
+      "bestSeason": "Year-round, sunset views",
+      "summary": "Elevated historic fortress grounds with quiet shaded lawns, brick ramparts, and unobstructed views over the Vltava river.",
+      "highlights": "Brick fortification walk, Slavín park paths, Vltava river lookout.",
+      "sourceId": 4
+    },
+    {
+      "id": "kampa",
+      "name": "Kampa and Čertovka",
+      "category": "river",
+      "categoryLabel": "River & Island Park",
+      "elevationOrArea": "Riverside island along Čertovka canal",
+      "district": "Prague 1 (Malá Strana)",
+      "transport": "Tram 12, 15, 20, 22 to Hellichova or Malostranské náměstí.",
+      "bestSeason": "Spring and Summer",
+      "summary": "A peaceful riverside park separated from Malá Strana by the narrow Čertovka mill stream and framed by historic weeping willows.",
+      "highlights": "Grand Priory Mill wheel, shaded lawn, flat riverside paths.",
+      "sourceId": 5
+    },
+    {
+      "id": "charles-bridge",
+      "name": "Charles Bridge and riverbanks",
+      "category": "river",
+      "categoryLabel": "Riverbank",
+      "elevationOrArea": "Central Vltava corridor",
+      "district": "Prague 1",
+      "transport": "Metro A to Staroměstská or Malostranská; tram 2, 17, 18.",
+      "bestSeason": "Early morning year-round",
+      "summary": "The classic central Vltava promenade linking Střelecký Island, Smíchov embankments, and Čertovka under tall riverside trees.",
+      "highlights": "Střelecký Island access, winter waterbird watching, dawn riverside walk.",
+      "sourceId": 5
+    },
+    {
+      "id": "kunraticky",
+      "name": "Kunratický les",
+      "category": "forest",
+      "categoryLabel": "Forest",
+      "elevationOrArea": "295 ha municipal forest",
+      "district": "Prague 4 / Prague 11",
+      "transport": "Metro C to Roztyly or Chodov (direct trailhead access).",
+      "bestSeason": "Summer shade and Autumn foliage",
+      "summary": "One of Prague's largest contiguous woodlands, crisscrossed by marked forest trails, wooden footbridges, and the Kunratice brook.",
+      "highlights": "Nový hrad ruin loop, forest playground, deer enclosure, marked Czech hiking trails.",
+      "sourceId": 3
+    },
+    {
+      "id": "prokopske",
+      "name": "Děvín and Prokopské údolí",
+      "category": "valley",
+      "categoryLabel": "Valley",
+      "elevationOrArea": "Protected nature reserve",
+      "district": "Prague 5",
+      "transport": "Metro B to Jinonice or Nové Butovice; or train S6 to Praha-Hlubočepy.",
+      "bestSeason": "Spring wildflowers and Autumn",
+      "summary": "A dramatic limestone valley and nature reserve with Devonian rock outcrops, steppe meadows, and panoramic views from Děvín ridge.",
+      "highlights": "Hlubočepy quarry lake, Děvín steppe viewpoint, paved valley cycle/footpath.",
+      "sourceId": 6
+    },
+    {
+      "id": "ladronka",
+      "name": "Park Ladronka",
+      "category": "park",
+      "categoryLabel": "Park",
+      "elevationOrArea": "4.2 km lit recreational circuit",
+      "district": "Prague 6 (Břevnov)",
+      "transport": "Tram 22, 25 to Vypich; or bus 191 to Rozýnova.",
+      "bestSeason": "Spring to Autumn",
+      "summary": "An open hilltop park stretching across a windy plateau in Prague 6, popular with walkers, families, inline skaters, and community festivals.",
+      "highlights": "Smooth step-free circuit, historic Ladronka homestead, Witches' Night festival.",
+      "sourceId": 7
+    },
+    {
+      "id": "zoo",
+      "name": "Zoo Praha (Troja)",
+      "category": "valley",
+      "categoryLabel": "Valley & Hillside",
+      "elevationOrArea": "58 ha terraced Troja valley",
+      "district": "Prague 7 (Troja)",
+      "transport": "Metro C to Nádraží Holešovice + Bus 112 to Zoologická zahrada; or summer river ferry.",
+      "bestSeason": "Spring, Summer, and mild Autumn",
+      "summary": "Set along forested sandstone slopes and the Vltava floodplain in Troja, adjacent to Prague Botanical Garden and Stromovka footbridge.",
+      "highlights": "Hillside valley trails, riverside bike path connection, Botanical Garden next door.",
+      "sourceId": 8
+    }
+  ]
+}

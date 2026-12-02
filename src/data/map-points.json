@@ -1,0 +1,10 @@
+{
+  "provider": "Mapy.cz / Leaflet + OpenStreetMap integration planned for next semester",
+  "center": { "lat": 50.0755, "lon": 14.4378, "zoom": 12 },
+  "markers": [
+    { "name": "Petřín Lookout", "lat": 50.0835, "lon": 14.3951, "transit": "Tram 9, 12, 22 (Újezd)" },
+    { "name": "Vyšehrad Ramparts", "lat": 50.0644, "lon": 14.4197, "transit": "Metro C (Vyšehrad)" },
+    { "name": "Kunratický les", "lat": 50.0258, "lon": 14.4694, "transit": "Metro C (Roztyly)" },
+    { "name": "Prokopské údolí", "lat": 50.0419, "lon": 14.3711, "transit": "Metro B (Jinonice) / Train S6" }
+  ]
+}

@@ -1,0 +1,37 @@
+=== 1. WCAG 2.2 AA CONTRAST VERIFICATION ===
+  [PASS] --color-text on --color-bg: 15.59:1 (req >= 4.5:1)
+  [PASS] --color-text on --color-surface: 16.35:1 (req >= 4.5:1)
+  [PASS] --color-text-muted on --color-bg: 7.57:1 (req >= 4.5:1)
+  [PASS] --color-text-muted on --color-surface: 7.94:1 (req >= 4.5:1)
+  [PASS] --color-text-muted on --color-surface-alt: 7.06:1 (req >= 4.5:1)
+  [PASS] --color-primary on --color-surface: 9.70:1 (req >= 4.5:1)
+  [PASS] --color-primary on --color-bg: 9.25:1 (req >= 4.5:1)
+  [PASS] --color-on-primary on --color-primary-hover: 12.93:1 (req >= 4.5:1)
+  [PASS] --color-accent on --color-surface: 6.76:1 (req >= 4.5:1)
+  [PASS] --color-accent on --color-accent-bg: 6.18:1 (req >= 4.5:1)
+  [PASS] --color-notice-text on --color-notice-bg: 14.09:1 (req >= 4.5:1)
+  [PASS] --color-footer-muted on --color-notice-bg: 10.10:1 (req >= 4.5:1)
+  [PASS] --color-error on --color-surface: 7.52:1 (req >= 4.5:1)
+  [PASS] --color-success on --color-surface: 8.14:1 (req >= 4.5:1)
+  [PASS] --color-border-strong UI border on --color-surface: 4.80:1 (req >= 3.0:1)
+
+=== 2. HTML, SEO, ACCESSIBILITY & LINK AUDIT ===
+  index.html: lang=en, h1=1, skipped_h=False, canonical=1, og=True, jsonld=True, notice=True, bad_imgs=[]
+  places.html: lang=en, h1=1, skipped_h=False, canonical=1, og=True, jsonld=True, notice=True, bad_imgs=[]
+  trails.html: lang=en, h1=1, skipped_h=False, canonical=1, og=True, jsonld=True, notice=True, bad_imgs=[]
+  seasons.html: lang=en, h1=1, skipped_h=False, canonical=1, og=True, jsonld=True, notice=True, bad_imgs=[]
+  events.html: lang=en, h1=1, skipped_h=False, canonical=1, og=True, jsonld=True, notice=True, bad_imgs=[]
+  local.html: lang=en, h1=1, skipped_h=False, canonical=1, og=True, jsonld=True, notice=True, bad_imgs=[]
+  transport.html: lang=en, h1=1, skipped_h=False, canonical=1, og=True, jsonld=True, notice=True, bad_imgs=[]
+  plan.html: lang=en, h1=1, skipped_h=False, canonical=1, og=True, jsonld=True, notice=True, bad_imgs=[]
+  sources.html: lang=en, h1=1, skipped_h=False, canonical=1, og=True, jsonld=True, notice=True, bad_imgs=[]
+
+  Unique titles: 9/9
+  Unique descriptions: 9/9
+  Identical nav across all pages: True (9 items)
+  Broken internal links: []
+  All 3 authors on index.html: True
+  Valid JSON datasets: 7 (contact-response.json, events.json, local.json, map-points.json, places.json, trails.json, weather.json)
+  node_modules present: False
+
+ALL AUTOMATED CHECKS PASSED.

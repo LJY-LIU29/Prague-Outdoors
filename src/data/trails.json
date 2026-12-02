@@ -1,0 +1,44 @@
+{
+  "trails": [
+    {
+      "id": "novy-hrad",
+      "name": "Nový hrad loop",
+      "area": "Kunratický les (Prague 4)",
+      "distanceKm": 5.2,
+      "duration": "1.5 hours",
+      "difficulty": "Easy–Moderate",
+      "surface": "Forest gravel & earth paths",
+      "access": "Metro C – Roztyly"
+    },
+    {
+      "id": "up-petrin",
+      "name": "Up Petřín hill",
+      "area": "Petřín (Prague 1 / 5)",
+      "distanceKm": 3.4,
+      "duration": "1.2 hours",
+      "difficulty": "Moderate (steep climb)",
+      "surface": "Paved park & orchard paths",
+      "access": "Tram 9, 12, 22 – Újezd"
+    },
+    {
+      "id": "prokopske-valley",
+      "name": "Prokopské údolí",
+      "area": "Děvín & Valley (Prague 5)",
+      "distanceKm": 6.0,
+      "duration": "2 hours",
+      "difficulty": "Easy (valley floor) / Moderate (ridge)",
+      "surface": "Asphalt cycleway + limestone trail",
+      "access": "Metro B – Jinonice / Train S6"
+    },
+    {
+      "id": "river-kampa",
+      "name": "River walk Kampa – Charles Bridge",
+      "area": "Malá Strana & Vltava (Prague 1)",
+      "distanceKm": 2.6,
+      "duration": "50 mins",
+      "difficulty": "Easy (step-free)",
+      "surface": "Cobblestone & flat park paths",
+      "access": "Tram 12, 22 – Hellichova"
+    }
+  ]
+}

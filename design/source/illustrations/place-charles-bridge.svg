@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    
+    <linearGradient id="skyCB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#98C1D9"/>
+      <stop offset="65%" stop-color="#E0FBFC"/>
+      <stop offset="100%" stop-color="#FFF1D0"/>
+    </linearGradient>
+    <linearGradient id="waterCB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A859E"/>
+      <stop offset="100%" stop-color="#28536B"/>
+    </linearGradient>
+    
+  </defs>
+  
+    <rect width="1200" height="800" fill="url(#skyCB)"/>
+    <circle cx="980" cy="180" r="64" fill="#FFD166" opacity="0.85"/>
+    <g transform="translate(280,130) scale(1.1)" opacity="0.7" fill="#FFFFFF"><ellipse cx="0" cy="0" rx="58" ry="22"/><ellipse cx="-32" cy="6" rx="36" ry="16"/><ellipse cx="36" cy="8" rx="34" ry="15"/></g>
+    <!-- Distant hills -->
+    <path d="M0,390 Q350,280 750,360 T1200,320 L1200,450 L0,450 Z" fill="#7CA982"/>
+    <!-- Charles Bridge silhouette -->
+    <path d="M0,385 H1200 V445 H1080 Q1010,395 940,445 H820 Q750,395 680,445 H560 Q490,395 420,445 H300 Q230,395 160,445 H0 Z" fill="#6D5F53"/>
+    <!-- Bridge tower -->
+    <rect x="860" y="255" width="66" height="150" fill="#544940"/>
+    <polygon points="893,195 852,255 934,255" fill="#3B332D"/>
+    <!-- Water -->
+    <rect x="0" y="445" width="1200" height="355" fill="url(#waterCB)"/>
+    <path d="M220,520 H540 M660,575 H980 M350,650 H710" stroke="#BCE0EB" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+    <!-- Swans -->
+    <g fill="#FFFFFF">
+      <ellipse cx="520" cy="610" rx="26" ry="13"/>
+      <path d="M538,608 Q550,582 544,572" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="600" cy="635" rx="22" ry="11"/>
+      <path d="M615,633 Q626,610 620,602" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- Green riverbank left & bottom -->
+    <path d="M0,515 Q210,550 320,700 L360,800 L0,800 Z" fill="#2D6A4F"/>
+    <g transform="translate(115,515) scale(1.35)"><rect x="-6" y="0" width="12" height="58" rx="4" fill="#5C4033"/><circle cx="0" cy="-24" r="44" fill="#1B4332"/><circle cx="-26" cy="-10" r="30" fill="#40916C"/><circle cx="24" cy="-12" r="32" fill="#40916C"/><circle cx="-6" cy="-42" r="28" fill="#40916C" opacity="0.85"/></g>
+    <g transform="translate(245,595) scale(1.0)"><rect x="-6" y="0" width="12" height="58" rx="4" fill="#5C4033"/><circle cx="0" cy="-24" r="44" fill="#2D6A4F"/><circle cx="-26" cy="-10" r="30" fill="#52B788"/><circle cx="24" cy="-12" r="32" fill="#52B788"/><circle cx="-6" cy="-42" r="28" fill="#52B788" opacity="0.85"/></g>
+    
+</svg>

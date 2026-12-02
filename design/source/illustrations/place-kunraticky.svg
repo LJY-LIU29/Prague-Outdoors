@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    
+    <linearGradient id="canopyBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8F3DC"/>
+      <stop offset="40%" stop-color="#52B788"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+    
+  </defs>
+  
+    <rect width="1200" height="800" fill="url(#canopyBg)"/>
+    <!-- Sunbeams -->
+    <polygon points="340,0 520,0 780,800 480,800" fill="#FFF8D6" opacity="0.18"/>
+    <polygon points="620,0 740,0 1050,800 840,800" fill="#FFF8D6" opacity="0.14"/>
+    <!-- Forest floor & dirt trail -->
+    <rect x="0" y="540" width="1200" height="260" fill="#2D5A3F"/>
+    <polygon points="530,540 670,540 880,800 320,800" fill="#C9B38C"/>
+    <!-- Background tree trunks -->
+    <g fill="#3E4E44" opacity="0.65">
+      <rect x="140" y="140" width="24" height="440"/>
+      <rect x="290" y="100" width="22" height="460"/>
+      <rect x="460" y="160" width="18" height="390"/>
+      <rect x="740" y="150" width="20" height="400"/>
+      <rect x="890" y="110" width="24" height="460"/>
+      <rect x="1040" y="130" width="26" height="450"/>
+    </g>
+    <!-- Canopy clusters -->
+    <circle cx="200" cy="120" r="170" fill="#2D6A4F"/>
+    <circle cx="450" cy="90" r="190" fill="#40916C"/>
+    <circle cx="760" cy="110" r="185" fill="#2D6A4F"/>
+    <circle cx="1020" cy="100" r="195" fill="#1B4332"/>
+    <!-- Foreground trees with Czech hiking trail marker -->
+    <rect x="95" y="40" width="66" height="760" fill="#5A4232"/>
+    <rect x="1030" y="40" width="74" height="760" fill="#4E3829"/>
+    <g transform="translate(1042, 390)">
+      <rect x="0" y="0" width="48" height="48" rx="4" fill="#FFFFFF"/>
+      <rect x="0" y="16" width="48" height="16" fill="#1B4D38"/>
+    </g>
+    <g transform="translate(360,520) scale(0.9)"><rect x="-5" y="0" width="10" height="42" fill="#4A3525"/><polygon points="0,-115 -34,-50 34,-50" fill="#2D6A4F"/><polygon points="0,-82 -44,-16 44,-16" fill="#1B4332"/><polygon points="0,-46 -52,18 52,18" fill="#1B4332"/></g>
+    <g transform="translate(860,530) scale(0.95)"><rect x="-5" y="0" width="10" height="42" fill="#4A3525"/><polygon points="0,-115 -34,-50 34,-50" fill="#2D6A4F"/><polygon points="0,-82 -44,-16 44,-16" fill="#1B4332"/><polygon points="0,-46 -52,18 52,18" fill="#1B4332"/></g>
+    
+</svg>

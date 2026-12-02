@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Prague Outdoors emblem">
+  <rect width="48" height="48" rx="12" fill="#1B4D38"/>
+  <path d="M9 34c6-4 12-4 18 0s12 4 12 0" fill="none" stroke="#A7D7B8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 9c-7 5-10 12-10 18 0 4 4 6 10 6s10-2 10-6c0-6-3-13-10-18z" fill="#E8F3EC"/>
+  <path d="M24 14v19M24 22l5-4M24 26l-5-4" fill="none" stroke="#1B4D38" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "id": "evt-01",
+      "title": "Witches' Night (Pálení čarodějnic) at Park Ladronka",
+      "season": "spring",
+      "date": "2027-04-30",
+      "displayDate": "30 April (annual spring tradition)",
+      "location": "Park Ladronka, Prague 6",
+      "transport": "Tram 22, 25 to Vypich",
+      "entryType": "Real annual Prague event",
+      "description": "Traditional spring evening gathering on the Ladronka meadow with family workshops, live music, and a ceremonial bonfire.",
+      "sourceId": 7
+    },
+    {
+      "id": "evt-02",
+      "title": "Petřín Cherry Blossom Walk (Sample)",
+      "season": "spring",
+      "date": "2027-04-18",
+      "displayDate": "18 April (sample community walk)",
+      "location": "Seminary Garden, Petřín Hill",
+      "transport": "Tram 12, 22 to Újezd",
+      "entryType": "Sample entry (API-ready)",
+      "description": "Guided morning walk through the blooming fruit orchards of Petřín with heritage orchard tips and viewpoint stops.",
+      "sourceId": 2
+    },
+    {
+      "id": "evt-03",
+      "title": "Evening Vltava Riverbank Eco-Walk (Sample)",
+      "season": "summer",
+      "date": "2027-07-10",
+      "displayDate": "10 July (sample community walk)",
+      "location": "Kampa Park to Střelecký Island",
+      "transport": "Tram 22 to Újezd",
+      "entryType": "Sample entry (API-ready)",
+      "description": "Relaxed summer twilight walk along shaded Vltava embankments introducing urban waterbird habitats.",
+      "sourceId": 5
+    },
+    {
+      "id": "evt-04",
+      "title": "Kunratický les Mushroom & Forestry Morning (Sample)",
+      "season": "autumn",
+      "date": "2027-10-09",
+      "displayDate": "9 October (sample educational outing)",
+      "location": "Kunratický les (Roztyly trailhead)",
+      "transport": "Metro C to Roztyly",
+      "entryType": "Sample entry (API-ready)",
+      "description": "Autumn woodland walk explaining sustainable Prague municipal forestry and marked trail etiquette.",
+      "sourceId": 3
+    },
+    {
+      "id": "evt-05",
+      "title": "Karlín Christmas Market & Regional Crafts",
+      "season": "winter",
+      "date": "2026-12-13",
+      "displayDate": "December weekends (annual market)",
+      "location": "Karlínské náměstí, Prague 8",
+      "transport": "Metro B to Křižíkova",
+      "entryType": "Real seasonal community event",
+      "description": "Neighbourhood winter gathering featuring regional Czech food producers, hot drinks, and local handmade crafts outside the tourist centre.",
+      "sourceId": 9
+    },
+    {
+      "id": "evt-06",
+      "title": "Winter Solstice Bird Count along Čertovka (Sample)",
+      "season": "winter",
+      "date": "2026-12-20",
+      "displayDate": "20 December (sample nature event)",
+      "location": "Čertovka & Charles Bridge Embankment",
+      "transport": "Metro A to Malostranská",
+      "entryType": "Sample entry (API-ready)",
+      "description": "Short winter waterfront walk observing wintering swans, gulls, and ducks along the unfrozen Vltava.",
+      "sourceId": 5
+    }
+  ]
+}

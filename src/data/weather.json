@@ -1,0 +1,16 @@
+{
+  "city": "Prague (CZ0100)",
+  "mode": "API-ready mock forecast (Winter semester static sample)",
+  "provider": "Open-Meteo / CHMI integration planned for next semester",
+  "current": {
+    "condition": "Crisp & partly cloudy",
+    "tempC": 4,
+    "windKmh": 12,
+    "advice": "Wear windproof layers and sturdy shoes with good grip on shaded forest paths."
+  },
+  "outlook": [
+    { "day": "Today", "summary": "Partly cloudy", "tempRange": "1 °C / 5 °C" },
+    { "day": "Tomorrow", "summary": "Clear morning sun", "tempRange": "0 °C / 6 °C" },
+    { "day": "Weekend", "summary": "Light breeze, dry trails", "tempRange": "2 °C / 7 °C" }
+  ]
+}
