@@ -42,7 +42,7 @@
     {
       "id": "charles-bridge",
       "name": "Charles Bridge",
-      "category": "river",
+      "category": "historic site",
       "categoryLabel": "Historic Site",
       "elevationOrArea": "Central Vltava corridor",
       "district": "Prague 1",
@@ -94,7 +94,7 @@
     {
       "id": "zoo",
       "name": "Prague Zoo",
-      "category": "valley",
+      "category": "zoo",
       "categoryLabel": "Zoo",
       "elevationOrArea": "58 ha terraced Troja valley",
       "district": "Prague 7 (Troja)",
