@@ -46,6 +46,39 @@ function initPlacesPage() {
     });
   });
 
+  // Handle hash-based deep linking from Walks page (e.g., places.html#petrin)
+  function handleHashFilter() {
+    const hash = window.location.hash.slice(1); // remove #
+    if (hash) {
+      // Check if hash matches a place ID
+      const targetCard = document.getElementById(hash);
+      if (targetCard && targetCard.hasAttribute("data-place-card")) {
+        const category = targetCard.getAttribute("data-category");
+        // Check the corresponding radio button
+        const radio = document.querySelector(`input[name="place-type"][value="${category}"]`);
+        if (radio) {
+          radio.checked = true;
+          applyFilter(category);
+          // Scroll to the card
+          targetCard.scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+      }
+      // If hash is "all" or invalid, show all
+      const allRadio = document.querySelector('input[name="place-type"][value="all"]');
+      if (allRadio) {
+        allRadio.checked = true;
+        applyFilter("all");
+      }
+    }
+  }
+
+  // Initial hash handling
+  handleHashFilter();
+
+  // Listen for hash changes (e.g., user clicks another Place profile link)
+  window.addEventListener("hashchange", handleHashFilter);
+
   if (dialog && typeof dialog.showModal === "function") {
     const titleEl = document.getElementById("dialog-title");
     const badgeEl = document.getElementById("dialog-badge");
