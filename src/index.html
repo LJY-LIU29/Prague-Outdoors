@@ -267,6 +267,31 @@
       </div>
     </section>
 
+    <!-- Place Detail Modal -->
+    <dialog id="place-dialog" class="place-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <h2 id="dialog-title">Place details</h2>
+        <button id="dialog-close" class="btn btn-secondary" type="button">Close</button>
+      </div>
+      <div class="dialog-body">
+        <p><span id="dialog-badge" class="tag"></span></p>
+        <p id="dialog-summary"></p>
+        <dl>
+          <dt><strong>District &amp; Scale</strong></dt>
+          <dd id="dialog-district"></dd>
+          <dt style="margin-top: 0.75rem;"><strong>Public Transport (Metro, Tram, Bus)</strong></dt>
+          <dd id="dialog-transport"></dd>
+          <dt style="margin-top: 0.75rem;"><strong>Highlights</strong></dt>
+          <dd id="dialog-highlights"></dd>
+          <dt style="margin-top: 0.75rem;"><strong>Best Season</strong></dt>
+          <dd id="dialog-season"></dd>
+        </dl>
+      </div>
+      <div class="dialog-footer">
+        <a class="btn btn-primary" href="plan.html">Plan your visit</a>
+      </div>
+    </dialog>
+
     <section class="section section-alt" aria-labelledby="heading-seasonal">
       <div class="container">
         <h2 id="heading-seasonal">What's on this season</h2>
@@ -380,5 +405,6 @@
   </footer>
 
   <script type="module" src="./js/main.js"></script>
+  <script type="module" src="./js/index.js"></script>
 </body>
 </html>
