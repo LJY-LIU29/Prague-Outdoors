@@ -382,18 +382,37 @@
 
 /* Modal Dialog */
 dialog.place-dialog {
-  max-width: 38rem;
+  max-width: 42rem;
   width: calc(100% - 2rem);
-  border: 1px solid var(--color-border);
+  border: none;
   border-radius: var(--radius-lg);
   padding: 0;
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-lg);
   color: var(--color-text);
   background-color: var(--color-surface);
+  animation: dialog-enter 0.25s ease-out;
+}
+
+@keyframes dialog-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 dialog.place-dialog::backdrop {
-  background-color: rgb(19 42 31 / 0.62);
+  background-color: rgb(19 42 31 / 0.55);
+  backdrop-filter: blur(2px);
+  animation: backdrop-fade 0.2s ease-out;
+}
+
+@keyframes backdrop-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 .dialog-header {
@@ -401,26 +420,98 @@ dialog.place-dialog::backdrop {
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
-  padding: var(--space-4);
-  background-color: var(--color-surface-alt);
-  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-5) var(--space-6) var(--space-3);
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  color: var(--color-on-primary);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
 }
 
 .dialog-header h2 {
   margin: 0;
-  font-size: 1.3rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.dialog-header .btn-secondary {
+  background-color: rgba(255 255 255 / 0.15);
+  color: var(--color-on-primary);
+  border-color: rgba(255 255 255 / 0.3);
+}
+
+.dialog-header .btn-secondary:hover {
+  background-color: rgba(255 255 255 / 0.25);
 }
 
 .dialog-body {
-  padding: var(--space-4);
+  padding: var(--space-5) var(--space-6);
+}
+
+.dialog-body .tag {
+  background-color: var(--color-accent-bg);
+  color: var(--color-accent);
+  border-color: rgb(140 74 25 / 0.25);
+  font-size: 0.85rem;
+  padding: 0.25rem 0.75rem;
+  margin-bottom: var(--space-3);
+}
+
+#dialog-summary {
+  font-size: var(--text-lg);
+  line-height: 1.6;
+  color: var(--color-text);
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+dialog.place-dialog dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-3) var(--space-4);
+}
+
+dialog.place-dialog dt {
+  font-weight: 600;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+dialog.place-dialog dd {
+  margin: 0;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+dialog.place-dialog dd::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  margin-right: var(--space-3);
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+dialog.place-dialog dd {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
 }
 
 .dialog-footer {
-  padding: var(--space-3) var(--space-4) var(--space-4);
+  padding: var(--space-3) var(--space-6) var(--space-5);
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: var(--space-2);
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-surface-alt);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
 }
 
 /* Forms */
