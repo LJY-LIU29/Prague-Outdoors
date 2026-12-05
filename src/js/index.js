@@ -1,7 +1,7 @@
 /**
  * Home page specific functionality:
  * - Place detail modal with data from places.json
- * - Interactive map with place markers
+ * - Interactive Leaflet map with place markers
  * - Enhanced button interactions
  */
 import { fetchResource } from "./data.js";
@@ -23,6 +23,7 @@ function initPlaceModal() {
 
   let placesMap = new Map();
   let lastTrigger = null;
+  let leafletMap = null;
 
   // Load place data from JSON
   fetchResource("places")
@@ -30,16 +31,110 @@ function initPlaceModal() {
       if (data && Array.isArray(data.places)) {
         data.places.forEach((p) => placesMap.set(p.id, p));
       }
+      // Initialize map after data loads
+      initLeafletMap();
     })
     .catch(() => {
       // Fallback to data attributes on the card elements
+      initLeafletMap();
     });
+
+  function initLeafletMap() {
+    const mapContainer = document.getElementById("prague-map");
+    if (!mapContainer || typeof L === "undefined") {
+      return;
+    }
+
+    // Prague center coordinates
+    const pragueCenter = [50.0755, 14.4378];
+
+    // Initialize Leaflet map
+    leafletMap = L.map("prague-map", {
+      center: pragueCenter,
+      zoom: 12,
+      zoomControl: true,
+      scrollWheelZoom: true,
+      dragging: true,
+      touchZoom: true,
+    });
+
+    // Add OpenStreetMap tiles
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      maxZoom: 19,
+    }).addTo(leafletMap);
+
+    // Define place coordinates (approximate)
+    const placeCoords = {
+      petrin: [50.0826, 14.3989],
+      vysehrad: [50.0649, 14.4193],
+      kampa: [50.0861, 14.4064],
+      "charles-bridge": [50.0865, 14.4114],
+      kunraticky: [50.0156, 14.4877],
+      prokopske: [50.0297, 14.3703],
+      ladronka: [50.0972, 14.3528],
+      zoo: [50.1167, 14.4208],
+    };
+
+    // Create custom marker icon
+    const createMarkerIcon = (color) => {
+      return L.divIcon({
+        className: "prague-marker",
+        html: `<div class="prague-marker-icon" style="background: ${color};"></div>`,
+        iconSize: [24, 24],
+        iconAnchor: [12, 12],
+      });
+    };
+
+    // Category colors
+    const categoryColors = {
+      park: "#8F7B3A", // accent
+      river: "#1B6B45", // primary
+      forest: "#2D5A3D",
+      valley: "#4A6B3A",
+      "historic site": "#8F7B3A",
+      "nature reserve": "#3D6B4A",
+      zoo: "#8F7B3A",
+    };
+
+    // Add markers for each place
+    Object.entries(placeCoords).forEach(([placeId, coords]) => {
+      const item = placesMap.get(placeId);
+      const category = item?.category || "park";
+      const color = categoryColors[category.toLowerCase()] || categoryColors.park;
+
+      const marker = L.marker(coords, {
+        icon: createMarkerIcon(color),
+        title: item?.name || placeId,
+      }).addTo(leafletMap);
+
+      // Click handler - open modal without moving map
+      marker.on("click", (e) => {
+        // Prevent map from panning/zooming on click
+        e.originalEvent?.stopPropagation();
+        openModal(placeId);
+      });
+
+      // Keyboard accessibility
+      marker._icon?.setAttribute("tabindex", "0");
+      marker._icon?.setAttribute("role", "button");
+      marker._icon?.setAttribute("aria-label", `${item?.name || placeId}: ${item?.categoryLabel || category}`);
+      marker._icon?.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openModal(placeId);
+        }
+      });
+    });
+  }
 
   function openModal(placeId) {
     const card = document.querySelector(`[data-place="${placeId}"]`);
     const item = placesMap.get(placeId);
 
-    lastTrigger = document.querySelector(`[data-open-place="${placeId}"]`);
+    // Find the trigger - either a card button or map marker
+    lastTrigger = document.querySelector(`[data-open-place="${placeId}"]`) || 
+                  document.querySelector(`.prague-marker[data-place="${placeId}"]`);
 
     titleEl.textContent = item ? item.name : (card?.dataset.name || "Place details");
     badgeEl.textContent = item ? item.categoryLabel : (card?.dataset.categoryLabel || "");
@@ -51,8 +146,6 @@ function initPlaceModal() {
 
     dialog.showModal();
     closeBtn.focus();
-
-    // Add entrance animation class
     dialog.classList.add("is-open");
   }
 
@@ -65,71 +158,11 @@ function initPlaceModal() {
     }
   }
 
-  // Button click handlers
+  // Button click handlers (from "Places to start with" cards)
   document.querySelectorAll("[data-open-place]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const placeId = btn.getAttribute("data-open-place");
       openModal(placeId);
-    });
-  });
-
-  // Map marker click handlers
-  document.querySelectorAll(".map-marker").forEach((marker) => {
-    marker.addEventListener("click", () => {
-      const placeId = marker.getAttribute("data-place");
-      openModal(placeId);
-    });
-    marker.addEventListener("keydown", (event) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        const placeId = marker.getAttribute("data-place");
-        openModal(placeId);
-      }
-    });
-  });
-
-  // Map tooltip functionality
-  const tooltip = document.getElementById("map-tooltip");
-  const mapContainer = document.getElementById("prague-map");
-
-  document.querySelectorAll(".map-marker").forEach((marker) => {
-    marker.addEventListener("mouseenter", (event) => {
-      const placeId = marker.getAttribute("data-place");
-      const item = placesMap.get(placeId);
-      const name = item ? item.name : marker.getAttribute("aria-label")?.split(":")[0] || "Place";
-      const location = marker.getAttribute("aria-label")?.split(":").slice(1).join(":").trim() || "";
-      
-      tooltip.innerHTML = `<strong>${name}</strong><br>${location}`;
-      tooltip.hidden = false;
-      
-      // Position tooltip
-      const rect = mapContainer.getBoundingClientRect();
-      const markerRect = marker.getBoundingClientRect();
-      tooltip.style.left = `${markerRect.left - rect.left}px`;
-      tooltip.style.top = `${markerRect.top - rect.top}px`;
-    });
-    
-    marker.addEventListener("focus", (event) => {
-      const placeId = marker.getAttribute("data-place");
-      const item = placesMap.get(placeId);
-      const name = item ? item.name : marker.getAttribute("aria-label")?.split(":")[0] || "Place";
-      const location = marker.getAttribute("aria-label")?.split(":").slice(1).join(":").trim() || "";
-      
-      tooltip.innerHTML = `<strong>${name}</strong><br>${location}`;
-      tooltip.hidden = false;
-      
-      const rect = mapContainer.getBoundingClientRect();
-      const markerRect = marker.getBoundingClientRect();
-      tooltip.style.left = `${markerRect.left - rect.left}px`;
-      tooltip.style.top = `${markerRect.top - rect.top}px`;
-    });
-    
-    marker.addEventListener("mouseleave", () => {
-      tooltip.hidden = true;
-    });
-    
-    marker.addEventListener("blur", () => {
-      tooltip.hidden = true;
     });
   });
 
