@@ -35,9 +35,6 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <div class="notice-bar">
-      <p>Notice: This website was created by students and is used for teaching purposes only (CULS Prague, INFOAN3k / ETE52E).</p>
-    </div>
     <div class="container header-inner">
       <a class="brand" href="index.html">
         <img src="./assets/logo.svg" alt="" width="40" height="40">
@@ -59,7 +56,7 @@
           <li><a class="nav-link" href="local.html">Local</a></li>
           <li><a class="nav-link" href="transport.html">Transport</a></li>
           <li><a class="nav-link" href="plan.html">Plan visit</a></li>
-          <li><a class="nav-link" href="sources.html">About</a></li>
+          <li><a class="nav-link" href="sources.html">Sources</a></li>
         </ul>
       </nav>
     </div>
@@ -71,7 +68,7 @@
         <div>
           <h1>Nature is closer than you think</h1>
           <p class="hero-lead">
-            Prague is famous for its historic centre, yet quiet hills, 295-hectare woodlands, limestone valleys, and calm Vltava riverbanks sit just a short metro or tram ride away.
+            Prague is famous for its historic centre, yet quiet hills, 295-hectare woodlands, limestone valleys, and calm Vltava riverbanks lie just a short metro or tram ride away.
           </p>
           <div class="btn-group">
             <a class="btn btn-primary" href="places.html">Explore places</a>
@@ -88,30 +85,6 @@
             fetchpriority="high"
             alt="Scenic view of Prague's green Petřín Hill and the curving Vltava riverbank framed by trees">
         </figure>
-      </div>
-    </section>
-
-    <section class="section section-alt" aria-labelledby="heading-numbers">
-      <div class="container">
-        <h2 id="heading-numbers">Prague in numbers</h2>
-        <div class="grid-facts">
-          <article class="fact-tile">
-            <span class="fact-number">CZ0100</span>
-            <p class="fact-label">City of Prague LAU 1 &amp; LAU 2 statistical region <a class="cite-link" href="sources.html#src-1">[1]</a></p>
-          </article>
-          <article class="fact-tile">
-            <span class="fact-number">327 m</span>
-            <p class="fact-label">Elevation of Petřín Hill above sea level <a class="cite-link" href="sources.html#src-2">[2]</a></p>
-          </article>
-          <article class="fact-tile">
-            <span class="fact-number">295 ha</span>
-            <p class="fact-label">Area of the municipal forest Kunratický les <a class="cite-link" href="sources.html#src-3">[3]</a></p>
-          </article>
-          <article class="fact-tile">
-            <span class="fact-number">4 seasons</span>
-            <p class="fact-label">Spring blossoms, summer riverbanks, autumn woods, winter markets</p>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -252,42 +225,83 @@
       </div>
     </section>
 
-    <section class="section section-alt" aria-labelledby="heading-why">
+    <section class="section section-alt" aria-labelledby="heading-seasonal">
       <div class="container">
-        <h2 id="heading-why">Why this guide</h2>
-        <div class="grid-two">
+        <h2 id="heading-seasonal">What's on this season</h2>
+        <div class="grid-cards">
           <article class="card">
+            <div class="card-media">
+              <img
+                src="./assets/images/season-spring-800.webp"
+                srcset="./assets/images/season-spring-400.webp 400w, ./assets/images/season-spring-800.webp 800w, ./assets/images/season-spring-1200.webp 1200w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw"
+                width="1200"
+                height="800"
+                loading="lazy"
+                alt="Cherry blossoms blooming across Prague parks">
+            </div>
             <div class="card-body">
-              <h3>Spreading visitors beyond the old town</h3>
-              <p>Most city guides concentrate on a two-square-kilometre core. Prague Outdoors encourages tourists and students to explore outer-district forests, valley reserves, and neighbourhood markets.</p>
+              <span class="tag">Spring</span>
+              <h3>Cherry Blossoms & Markets</h3>
+              <p>Petřín orchards and Vrtba Garden bloom in April. Easter markets fill Old Town and Wenceslas Squares with local crafts.</p>
+              <a href="seasons.html#spring" class="btn btn-secondary">Spring guide</a>
             </div>
           </article>
           <article class="card">
+            <div class="card-media">
+              <img
+                src="./assets/images/season-summer-800.webp"
+                srcset="./assets/images/season-summer-400.webp 400w, ./assets/images/season-summer-800.webp 800w, ./assets/images/season-summer-1200.webp 1200w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw"
+                width="1200"
+                height="800"
+                loading="lazy"
+                alt="Sunlit Vltava riverside with kayakers and cyclists">
+            </div>
             <div class="card-body">
-              <h3>Year-round local products &amp; transit</h3>
-              <p>Every destination includes straightforward metro, tram, or suburban rail stops alongside seasonal tips and local market halls—no Czech language skills required.</p>
+              <span class="tag">Summer</span>
+              <h3>Riverbanks & Outdoor Life</h3>
+              <p>Swim at Žluté lázně, paddle the Vltava, or cycle the 30 km riverside trail from Troja to Lahovice.</p>
+              <a href="seasons.html#summer" class="btn btn-secondary">Summer guide</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media">
+              <img
+                src="./assets/images/season-autumn-800.webp"
+                srcset="./assets/images/season-autumn-400.webp 400w, ./assets/images/season-autumn-800.webp 800w, ./assets/images/season-autumn-1200.webp 1200w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw"
+                width="1200"
+                height="800"
+                loading="lazy"
+                alt="Golden autumn foliage along Prague park avenues">
+            </div>
+            <div class="card-body">
+              <span class="tag">Autumn</span>
+              <h3>Forest Colours & Wine</h3>
+              <p>Hike Kunratický les or Prokopské údolí in peak foliage. Visit vineyard festivals in Troja and Břevnov.</p>
+              <a href="seasons.html#autumn" class="btn btn-secondary">Autumn guide</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media">
+              <img
+                src="./assets/images/season-winter-800.webp"
+                srcset="./assets/images/season-winter-400.webp 400w, ./assets/images/season-winter-800.webp 800w, ./assets/images/season-winter-1200.webp 1200w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw"
+                width="1200"
+                height="800"
+                loading="lazy"
+                alt="Snow-covered Prague market stalls with warm lights">
+            </div>
+            <div class="card-body">
+              <span class="tag">Winter</span>
+              <h3>Markets & Quiet Walks</h3>
+              <p>Christmas markets at Old Town, Wenceslas, and Náměstí Míru. Crisp forest walks in Petřín and Vyšehrad.</p>
+              <a href="seasons.html#winter" class="btn btn-secondary">Winter guide</a>
             </div>
           </article>
         </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="heading-about">
-      <div class="container">
-        <h2 id="heading-about">About this project</h2>
-        <article class="card">
-          <div class="card-body">
-            <p>
-              <strong>Prague Outdoors</strong> is a student web project created for teaching purposes only in the course <em>Internet Technologies – Client Side (INFOAN3k / ETE52E)</em> at the Czech University of Life Sciences Prague (Faculty of Economics and Management).
-            </p>
-            <p>
-              <strong>Project Authors:</strong> Lijie Luo, Zongyuan Chi, and Jingyi Liu.
-            </p>
-            <p>
-              <a href="sources.html">Read full project background, LAU CZ0100 notes, and ISO 690 sources</a>
-            </p>
-          </div>
-        </article>
       </div>
     </section>
   </main>
@@ -313,7 +327,7 @@
             <li><a href="places.html">All 8 places</a></li>
             <li><a href="trails.html">Walking routes</a></li>
             <li><a href="plan.html#contact-form">Contact &amp; suggestions</a></li>
-            <li><a href="sources.html">About &amp; ISO 690 sources</a></li>
+            <li><a href="sources.html">Sources</a></li>
           </ul>
         </div>
       </div>
