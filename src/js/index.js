@@ -28,21 +28,28 @@ function initPlaceModal() {
   // Load place data from JSON
   fetchResource("places")
     .then((data) => {
+      console.log("Places data loaded:", data);
       if (data && Array.isArray(data.places)) {
         data.places.forEach((p) => placesMap.set(p.id, p));
+        console.log("Places map populated with:", placesMap.size, "places");
       }
       // Initialize map after data loads
       initLeafletMap();
     })
-    .catch(() => {
+    .catch((err) => {
+      console.error("Failed to load places data:", err);
       // Fallback to data attributes on the card elements
       initLeafletMap();
     });
 
   function initLeafletMap() {
     const mapContainer = document.getElementById("prague-map");
-    if (!mapContainer || typeof L === "undefined") {
-      console.warn("Leaflet map container not found or L not defined");
+    if (!mapContainer) {
+      console.warn("Leaflet map container not found");
+      return;
+    }
+    if (typeof L === "undefined") {
+      console.warn("Leaflet (L) not defined - script may not have loaded yet");
       return;
     }
 
@@ -51,6 +58,8 @@ function initPlaceModal() {
       console.log("Map already initialized");
       return;
     }
+
+    console.log("Initializing Leaflet map...");
 
     // Prague center coordinates
     const pragueCenter = [50.0755, 14.4378];
