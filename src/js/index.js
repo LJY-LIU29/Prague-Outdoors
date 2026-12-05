@@ -1,6 +1,7 @@
 /**
  * Home page specific functionality:
  * - Place detail modal with data from places.json
+ * - Interactive map with place markers
  * - Enhanced button interactions
  */
 import { fetchResource } from "./data.js";
@@ -69,6 +70,66 @@ function initPlaceModal() {
     btn.addEventListener("click", () => {
       const placeId = btn.getAttribute("data-open-place");
       openModal(placeId);
+    });
+  });
+
+  // Map marker click handlers
+  document.querySelectorAll(".map-marker").forEach((marker) => {
+    marker.addEventListener("click", () => {
+      const placeId = marker.getAttribute("data-place");
+      openModal(placeId);
+    });
+    marker.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        const placeId = marker.getAttribute("data-place");
+        openModal(placeId);
+      }
+    });
+  });
+
+  // Map tooltip functionality
+  const tooltip = document.getElementById("map-tooltip");
+  const mapContainer = document.getElementById("prague-map");
+
+  document.querySelectorAll(".map-marker").forEach((marker) => {
+    marker.addEventListener("mouseenter", (event) => {
+      const placeId = marker.getAttribute("data-place");
+      const item = placesMap.get(placeId);
+      const name = item ? item.name : marker.getAttribute("aria-label")?.split(":")[0] || "Place";
+      const location = marker.getAttribute("aria-label")?.split(":").slice(1).join(":").trim() || "";
+      
+      tooltip.innerHTML = `<strong>${name}</strong><br>${location}`;
+      tooltip.hidden = false;
+      
+      // Position tooltip
+      const rect = mapContainer.getBoundingClientRect();
+      const markerRect = marker.getBoundingClientRect();
+      tooltip.style.left = `${markerRect.left - rect.left}px`;
+      tooltip.style.top = `${markerRect.top - rect.top}px`;
+    });
+    
+    marker.addEventListener("focus", (event) => {
+      const placeId = marker.getAttribute("data-place");
+      const item = placesMap.get(placeId);
+      const name = item ? item.name : marker.getAttribute("aria-label")?.split(":")[0] || "Place";
+      const location = marker.getAttribute("aria-label")?.split(":").slice(1).join(":").trim() || "";
+      
+      tooltip.innerHTML = `<strong>${name}</strong><br>${location}`;
+      tooltip.hidden = false;
+      
+      const rect = mapContainer.getBoundingClientRect();
+      const markerRect = marker.getBoundingClientRect();
+      tooltip.style.left = `${markerRect.left - rect.left}px`;
+      tooltip.style.top = `${markerRect.top - rect.top}px`;
+    });
+    
+    marker.addEventListener("mouseleave", () => {
+      tooltip.hidden = true;
+    });
+    
+    marker.addEventListener("blur", () => {
+      tooltip.hidden = true;
     });
   });
 
