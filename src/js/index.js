@@ -49,7 +49,7 @@ function initPlaceModal() {
       return;
     }
     if (typeof L === "undefined") {
-      console.warn("Leaflet (L) not defined - script may not have loaded yet");
+      console.warn("Leaflet (L) not defined - waiting for Leaflet to load...");
       // Retry after a short delay
       setTimeout(initLeafletMap, 100);
       return;
