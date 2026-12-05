@@ -68,6 +68,10 @@ function initPlaceModal() {
       return;
     }
 
+    // Force container to have proper dimensions for Leaflet
+    mapContainer.style.width = "100%";
+    mapContainer.style.height = "500px";
+
     console.log("Initializing Leaflet map...", {
       container: mapContainer,
       width: mapContainer.offsetWidth,
