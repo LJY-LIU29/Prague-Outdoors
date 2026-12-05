@@ -50,6 +50,8 @@ function initPlaceModal() {
     }
     if (typeof L === "undefined") {
       console.warn("Leaflet (L) not defined - script may not have loaded yet");
+      // Retry after a short delay
+      setTimeout(initLeafletMap, 100);
       return;
     }
 
@@ -59,7 +61,18 @@ function initPlaceModal() {
       return;
     }
 
-    console.log("Initializing Leaflet map...");
+    // Ensure container has dimensions
+    if (mapContainer.offsetWidth === 0 || mapContainer.offsetHeight === 0) {
+      console.warn("Map container has zero dimensions, retrying...");
+      setTimeout(initLeafletMap, 100);
+      return;
+    }
+
+    console.log("Initializing Leaflet map...", {
+      container: mapContainer,
+      width: mapContainer.offsetWidth,
+      height: mapContainer.offsetHeight,
+    });
 
     // Prague center coordinates
     const pragueCenter = [50.0755, 14.4378];
@@ -80,6 +93,13 @@ function initPlaceModal() {
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
         maxZoom: 19,
       }).addTo(leafletMap);
+
+      // Force map to invalidate size after a short delay (helps with rendering)
+      setTimeout(() => {
+        if (leafletMap) {
+          leafletMap.invalidateSize();
+        }
+      }, 0);
 
       // Define place coordinates (approximate)
       const placeCoords = {
