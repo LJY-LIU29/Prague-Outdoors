@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="./css/tokens.css">
   <link rel="stylesheet" href="./css/base.css">
   <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -363,44 +364,8 @@
     <section class="section section-alt" aria-labelledby="heading-map">
       <div class="container">
         <h2 id="heading-map">Explore Prague's Green Spaces</h2>
-        <div class="map-container" id="prague-map">
-          <svg viewBox="0 0 800 600" class="map-svg" role="img" aria-label="Map of Prague showing 8 green places">
-            <!-- Vltava River -->
-            <path class="map-river" d="M50,450 Q200,400 300,350 Q400,300 500,280 Q600,260 700,250 Q750,240 800,200" fill="none" stroke="var(--color-primary)" stroke-width="3" opacity="0.6"/>
-            <!-- Place markers -->
-            <g class="map-markers">
-              <!-- Petřín (Prague 1/5) -->
-              <circle class="map-marker" cx="280" cy="380" r="10" data-place="petrin" tabindex="0" role="button" aria-label="Petřín: Park & Hill, Prague 1 / Prague 5"/>
-              <!-- Vyšehrad (Prague 2) -->
-              <circle class="map-marker" cx="380" cy="340" r="10" data-place="vysehrad" tabindex="0" role="button" aria-label="Vyšehrad: Park & Historic Site, Prague 2"/>
-              <!-- Kampa (Prague 1) -->
-              <circle class="map-marker" cx="320" cy="360" r="10" data-place="kampa" tabindex="0" role="button" aria-label="Kampa and Čertovka: River & Island Park, Prague 1 (Malá Strana)"/>
-              <!-- Charles Bridge (Prague 1) -->
-              <circle class="map-marker" cx="350" cy="345" r="10" data-place="charles-bridge" tabindex="0" role="button" aria-label="Charles Bridge: Riverbank, Prague 1"/>
-              <!-- Kunratický les (Prague 4/11) -->
-              <circle class="map-marker" cx="550" cy="480" r="10" data-place="kunraticky" tabindex="0" role="button" aria-label="Kunratický les: Forest, Prague 4 / Prague 11"/>
-              <!-- Prokopské údolí (Prague 5) -->
-              <circle class="map-marker" cx="250" cy="420" r="10" data-place="prokopske" tabindex="0" role="button" aria-label="Děvín and Prokopské údolí: Nature Reserve, Prague 5"/>
-              <!-- Park Ladronka (Prague 6) -->
-              <circle class="map-marker" cx="150" cy="280" r="10" data-place="ladronka" tabindex="0" role="button" aria-label="Park Ladronka: Park, Prague 6 (Břevnov)"/>
-              <!-- Prague Zoo (Prague 7) -->
-              <circle class="map-marker" cx="450" cy="220" r="10" data-place="zoo" tabindex="0" role="button" aria-label="Prague Zoo: Zoo, Prague 7 (Troja)"/>
-            </g>
-            <!-- Place labels -->
-            <g class="map-labels">
-              <text x="280" y="360" text-anchor="middle" class="map-label" pointer-events="none">Petřín</text>
-              <text x="380" y="320" text-anchor="middle" class="map-label" pointer-events="none">Vyšehrad</text>
-              <text x="320" y="340" text-anchor="middle" class="map-label" pointer-events="none">Kampa</text>
-              <text x="350" y="325" text-anchor="middle" class="map-label" pointer-events="none">Charles Bridge</text>
-              <text x="550" y="460" text-anchor="middle" class="map-label" pointer-events="none">Kunratický les</text>
-              <text x="250" y="400" text-anchor="middle" class="map-label" pointer-events="none">Prokopské údolí</text>
-              <text x="150" y="260" text-anchor="middle" class="map-label" pointer-events="none">Ladronka</text>
-              <text x="450" y="200" text-anchor="middle" class="map-label" pointer-events="none">Prague Zoo</text>
-            </g>
-          </svg>
-          <div class="map-tooltip" id="map-tooltip" role="tooltip" hidden></div>
-        </div>
-        <p class="map-caption">Hover or focus a marker to see place name and location. Click for full details.</p>
+        <div class="map-container" id="prague-map" style="height: 500px;"></div>
+        <p class="map-caption">Click a marker to see place details. Map tiles by OpenStreetMap.</p>
       </div>
     </section>
   </main>
@@ -433,6 +398,7 @@
     </div>
   </footer>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script type="module" src="./js/main.js"></script>
   <script type="module" src="./js/index.js"></script>
 </body>
