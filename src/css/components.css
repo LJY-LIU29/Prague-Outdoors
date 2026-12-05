@@ -604,11 +604,12 @@ dialog.place-dialog {
   display: none;
 }
 
-/* Footer 2x4 Grid Layout */
+/* Footer Green Layout */
 .site-footer {
-  background-color: var(--color-surface);
-  border-top: 1px solid var(--color-border);
+  background-color: var(--color-primary);
+  border-top: 1px solid var(--color-primary-dark);
   padding: var(--space-6) 0 var(--space-4);
+  color: var(--color-on-primary);
 }
 
 .footer-grid {
@@ -622,18 +623,18 @@ dialog.place-dialog {
   grid-column: 1 / -1;
   text-align: center;
   padding-bottom: var(--space-4);
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .footer-brand h2 {
   margin: 0 0 var(--space-2);
   font-size: var(--text-xl);
-  color: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
 .footer-brand p {
   margin: 0;
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.9);
   max-width: 600px;
   margin-left: auto;
   margin-right: auto;
@@ -654,14 +655,14 @@ dialog.place-dialog {
 .footer-icon {
   width: 28px;
   height: 28px;
-  color: var(--color-primary);
+  color: var(--color-on-primary);
   flex-shrink: 0;
 }
 
 .footer-nav h2 {
   margin: 0;
   font-size: var(--text-lg);
-  color: var(--color-text);
+  color: var(--color-on-primary);
 }
 
 .footer-nav-list {
@@ -680,7 +681,7 @@ dialog.place-dialog {
 .footer-nav-list a {
   display: block;
   padding: var(--space-2) var(--space-3);
-  color: var(--color-text);
+  color: var(--color-on-primary);
   text-decoration: none;
   border-radius: var(--radius-sm);
   transition: background-color 0.15s ease, color 0.15s ease;
@@ -688,26 +689,27 @@ dialog.place-dialog {
 }
 
 .footer-nav-list a:hover {
-  background-color: var(--color-primary);
+  background-color: rgba(255, 255, 255, 0.2);
   color: var(--color-on-primary);
 }
 
 .footer-bottom {
   grid-column: 1 / -1;
   padding-top: var(--space-4);
-  border-top: 1px solid var(--color-border);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
   text-align: center;
 }
 
 .footer-github {
   margin: 0 0 var(--space-2);
   font-size: var(--text-sm);
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .footer-github a {
-  color: var(--color-primary);
+  color: var(--color-on-primary);
   text-decoration: none;
+  font-weight: 600;
 }
 
 .footer-github a:hover {
@@ -717,7 +719,7 @@ dialog.place-dialog {
 .footer-student {
   margin: 0;
   font-size: var(--text-sm);
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.8);
 }
 
 @media (max-width: 48rem) {
@@ -1175,11 +1177,12 @@ dialog.place-dialog dd {
   display: none;
 }
 
-/* Footer 2x4 Grid Layout */
+/* Footer Green Layout */
 .site-footer {
-  background-color: var(--color-surface);
-  border-top: 1px solid var(--color-border);
+  background-color: var(--color-primary);
+  border-top: 1px solid var(--color-primary-dark);
   padding: var(--space-6) 0 var(--space-4);
+  color: var(--color-on-primary);
 }
 
 .footer-grid {
@@ -1193,18 +1196,18 @@ dialog.place-dialog dd {
   grid-column: 1 / -1;
   text-align: center;
   padding-bottom: var(--space-4);
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .footer-brand h2 {
   margin: 0 0 var(--space-2);
   font-size: var(--text-xl);
-  color: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
 .footer-brand p {
   margin: 0;
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.9);
   max-width: 600px;
   margin-left: auto;
   margin-right: auto;
@@ -1225,14 +1228,14 @@ dialog.place-dialog dd {
 .footer-icon {
   width: 28px;
   height: 28px;
-  color: var(--color-primary);
+  color: var(--color-on-primary);
   flex-shrink: 0;
 }
 
 .footer-nav h2 {
   margin: 0;
   font-size: var(--text-lg);
-  color: var(--color-text);
+  color: var(--color-on-primary);
 }
 
 .footer-nav-list {
@@ -1251,7 +1254,7 @@ dialog.place-dialog dd {
 .footer-nav-list a {
   display: block;
   padding: var(--space-2) var(--space-3);
-  color: var(--color-text);
+  color: var(--color-on-primary);
   text-decoration: none;
   border-radius: var(--radius-sm);
   transition: background-color 0.15s ease, color 0.15s ease;
@@ -1259,26 +1262,27 @@ dialog.place-dialog dd {
 }
 
 .footer-nav-list a:hover {
-  background-color: var(--color-primary);
+  background-color: rgba(255, 255, 255, 0.2);
   color: var(--color-on-primary);
 }
 
 .footer-bottom {
   grid-column: 1 / -1;
   padding-top: var(--space-4);
-  border-top: 1px solid var(--color-border);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
   text-align: center;
 }
 
 .footer-github {
   margin: 0 0 var(--space-2);
   font-size: var(--text-sm);
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .footer-github a {
-  color: var(--color-primary);
+  color: var(--color-on-primary);
   text-decoration: none;
+  font-weight: 600;
 }
 
 .footer-github a:hover {
@@ -1288,7 +1292,7 @@ dialog.place-dialog dd {
 .footer-student {
   margin: 0;
   font-size: var(--text-sm);
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.8);
 }
 
 @media (max-width: 48rem) {
@@ -1523,11 +1527,12 @@ dialog.place-dialog dd {
   display: none;
 }
 
-/* Footer 2x4 Grid Layout */
+/* Footer Green Layout */
 .site-footer {
-  background-color: var(--color-surface);
-  border-top: 1px solid var(--color-border);
+  background-color: var(--color-primary);
+  border-top: 1px solid var(--color-primary-dark);
   padding: var(--space-6) 0 var(--space-4);
+  color: var(--color-on-primary);
 }
 
 .footer-grid {
@@ -1541,18 +1546,18 @@ dialog.place-dialog dd {
   grid-column: 1 / -1;
   text-align: center;
   padding-bottom: var(--space-4);
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .footer-brand h2 {
   margin: 0 0 var(--space-2);
   font-size: var(--text-xl);
-  color: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
 .footer-brand p {
   margin: 0;
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.9);
   max-width: 600px;
   margin-left: auto;
   margin-right: auto;
@@ -1573,14 +1578,14 @@ dialog.place-dialog dd {
 .footer-icon {
   width: 28px;
   height: 28px;
-  color: var(--color-primary);
+  color: var(--color-on-primary);
   flex-shrink: 0;
 }
 
 .footer-nav h2 {
   margin: 0;
   font-size: var(--text-lg);
-  color: var(--color-text);
+  color: var(--color-on-primary);
 }
 
 .footer-nav-list {
@@ -1599,7 +1604,7 @@ dialog.place-dialog dd {
 .footer-nav-list a {
   display: block;
   padding: var(--space-2) var(--space-3);
-  color: var(--color-text);
+  color: var(--color-on-primary);
   text-decoration: none;
   border-radius: var(--radius-sm);
   transition: background-color 0.15s ease, color 0.15s ease;
@@ -1607,26 +1612,27 @@ dialog.place-dialog dd {
 }
 
 .footer-nav-list a:hover {
-  background-color: var(--color-primary);
+  background-color: rgba(255, 255, 255, 0.2);
   color: var(--color-on-primary);
 }
 
 .footer-bottom {
   grid-column: 1 / -1;
   padding-top: var(--space-4);
-  border-top: 1px solid var(--color-border);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
   text-align: center;
 }
 
 .footer-github {
   margin: 0 0 var(--space-2);
   font-size: var(--text-sm);
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .footer-github a {
-  color: var(--color-primary);
+  color: var(--color-on-primary);
   text-decoration: none;
+  font-weight: 600;
 }
 
 .footer-github a:hover {
@@ -1636,7 +1642,7 @@ dialog.place-dialog dd {
 .footer-student {
   margin: 0;
   font-size: var(--text-sm);
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.8);
 }
 
 @media (max-width: 48rem) {
