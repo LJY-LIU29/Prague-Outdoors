@@ -238,4 +238,17 @@ function initPlaceModal() {
   });
 }
 
-document.addEventListener("DOMContentLoaded", initPlaceModal);
+function waitForLeaflet() {
+  return new Promise((resolve) => {
+    if (typeof L !== "undefined") {
+      resolve();
+    } else {
+      window.addEventListener("leaflet-loaded", () => resolve(), { once: true });
+      // Fallback timeout
+      setTimeout(resolve, 5000);
+    }
+  }
+}
+
+// Wait for Leaflet before initializing
+waitForLeaflet().then(initPlaceModal);
