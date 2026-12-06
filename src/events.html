@@ -77,11 +77,11 @@
 
       <h1>Upcoming seasonal events</h1>
       <p>
-        This page demonstrates dynamic JSON loading through our central Fetch data layer (<code>js/config.js</code> + <code>js/data.js</code>). Listings include real annual Prague events alongside clearly labelled sample entries prepared for next semester's backend API.
+        Prague's parks, hills, and riverbanks come alive with seasonal festivals, open-air markets, and community gatherings throughout the year. From the lively Witches' Night bonfires on Ladronka's meadow in spring to the twinkling Advent markets of Karlín in winter, these events showcase the city's outdoor spirit. Browse the calendar below for dates, locations, and transport tips to plan your visit.
       </p>
 
       <section class="section" aria-labelledby="heading-events">
-        <h2 id="heading-events">Event calendar (Fetch API)</h2>
+        <h2 id="heading-events">Seasonal event calendar</h2>
 
         <div class="toolbar-inline">
           <label for="event-season-filter"><strong>Filter by season:</strong></label>
@@ -92,13 +92,10 @@
             <option value="autumn">Autumn</option>
             <option value="winter">Winter</option>
           </select>
-          <button id="reload-events" class="btn btn-secondary" type="button">Reload JSON</button>
-          <button id="simulate-events-error" class="btn btn-secondary" type="button">Test error state</button>
-          <button id="simulate-events-empty" class="btn btn-secondary" type="button">Test empty state</button>
         </div>
 
         <div id="events-state" class="state-banner state-banner--loading" aria-live="polite">
-          <p>Loading upcoming Prague seasonal events from JSON data...</p>
+          <p>Loading upcoming Prague seasonal events...</p>
         </div>
 
         <div id="events-list" class="grid-cards"></div>
@@ -107,14 +104,14 @@
           <div class="grid-cards">
             <article class="card">
               <div class="card-body">
-                <span class="tag">Spring · Real annual event</span>
+                <span class="tag">Spring</span>
                 <h3>Witches' Night (Pálení čarodějnic) at Park Ladronka</h3>
                 <p>30 April · Park Ladronka, Prague 6 (Tram 22, 25 to Vypich).</p>
               </div>
             </article>
             <article class="card">
               <div class="card-body">
-                <span class="tag">Winter · Real seasonal event</span>
+                <span class="tag">Winter</span>
                 <h3>Karlín Christmas Market &amp; Regional Crafts</h3>
                 <p>December weekends · Karlínské náměstí, Prague 8 (Metro B to Křižíkova).</p>
               </div>

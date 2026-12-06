@@ -9,7 +9,7 @@ function createEventCard(item) {
 
   const tag = document.createElement("span");
   tag.className = "tag";
-  tag.textContent = `${item.season.charAt(0).toUpperCase()}${item.season.slice(1)} · ${item.entryType}`;
+  tag.textContent = item.season.charAt(0).toUpperCase() + item.season.slice(1);
 
   const heading = document.createElement("h3");
   heading.textContent = item.title;
@@ -29,11 +29,6 @@ function createEventCard(item) {
 
   const actions = document.createElement("div");
   actions.className = "card-actions";
-  const sourceLink = document.createElement("a");
-  sourceLink.className = "cite-link";
-  sourceLink.href = `sources.html#src-${item.sourceId}`;
-  sourceLink.textContent = `Source [${item.sourceId}]`;
-  actions.append(sourceLink);
 
   body.append(tag, heading, meta, desc, transit, actions);
   article.append(body);
@@ -44,9 +39,6 @@ function initEventsPage() {
   const container = document.getElementById("events-list");
   const stateEl = document.getElementById("events-state");
   const seasonSelect = document.getElementById("event-season-filter");
-  const simulateErrorBtn = document.getElementById("simulate-events-error");
-  const simulateEmptyBtn = document.getElementById("simulate-events-empty");
-  const reloadBtn = document.getElementById("reload-events");
 
   if (!container || !stateEl) {
     return;
@@ -80,7 +72,7 @@ function initEventsPage() {
     }
 
     stateEl.className = "live-status";
-    stateEl.textContent = `Showing ${list.length} ${list.length === 1 ? "event" : "events"} loaded via Fetch API.`;
+    stateEl.textContent = `Showing ${list.length} ${list.length === 1 ? "event" : "events"}.`;
     stateEl.hidden = false;
 
     const fragment = document.createDocumentFragment();
@@ -96,16 +88,11 @@ function initEventsPage() {
     renderEvents(filtered);
   }
 
-  async function loadEvents({ simulateError = false, simulateEmpty = false } = {}) {
+  async function loadEvents({ simulateError = false } = {}) {
     container.replaceChildren();
-    setStateBanner("loading", "Loading upcoming Prague seasonal events from JSON data...");
+    setStateBanner("loading", "Loading upcoming Prague seasonal events...");
 
     try {
-      if (simulateEmpty) {
-        cachedEvents = [];
-        renderEvents([]);
-        return;
-      }
       const data = await fetchResource("events", { simulateError });
       cachedEvents = Array.isArray(data.events) ? data.events : [];
       filterAndRender();
@@ -120,15 +107,6 @@ function initEventsPage() {
 
   if (seasonSelect) {
     seasonSelect.addEventListener("change", filterAndRender);
-  }
-  if (simulateErrorBtn) {
-    simulateErrorBtn.addEventListener("click", () => loadEvents({ simulateError: true }));
-  }
-  if (simulateEmptyBtn) {
-    simulateEmptyBtn.addEventListener("click", () => loadEvents({ simulateEmpty: true }));
-  }
-  if (reloadBtn) {
-    reloadBtn.addEventListener("click", () => loadEvents());
   }
 
   loadEvents();
