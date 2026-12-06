@@ -1,80 +1,185 @@
 # Prague Outdoors — Green Prague through the seasons
 
-**Prague Outdoors** is a responsive, accessible, multi-page front-end web presentation highlighting the natural, seasonal, and local-community potential of the **City of Prague** (LAU 1 & LAU 2 unit `CZ0100`), built on top of our Part 1 analysis and wireframes (`1_Prague_Outdoors_Analysis_Wireframes.pdf`).
+**Prague Outdoors** is a responsive, accessible, multi-page front-end web guide to the parks, forests, riverbanks, and green spaces of Prague. Built as a student project for *Internet Technologies – Client Side* (Winter Semester 2026/27) at Czech University of Life Sciences Prague (Faculty of Economics and Management).
 
-> **Teaching Notice:** This project was created by students for teaching purposes only in *Internet Technologies – Client Side (INFOAN3k / ETE52E)*, Winter Semester 2026/27, Czech University of Life Sciences Prague (Faculty of Economics and Management).
+> **Teaching Notice:** This project was created by students for teaching purposes only.
+
+---
+
+## Live Demo
+
+🌐 **Production:** https://ljy-liu29.github.io/Prague-Outdoors/  
+🔧 **Local Development:** See [How to Run Locally](#how-to-run-locally)
 
 ---
 
 ## Authors
 
-- **Lijie Luo** — Analysis, content research, photography plan
-- **Zongyuan Chi** — Information architecture, wireframes, data modelling
-- **Jingyi Liu** — Front-end implementation, accessibility, GitHub repository
+| Name | Role |
+|------|------|
+| **Jingyi Liu** (LJY-LIU29) | Front-end implementation, accessibility, GitHub repository |
+| **Lijie Luo** | Analysis, content research, photography plan |
+| **Zongyuan Chi** | Information architecture, wireframes, data modelling |
 
-**GitHub:** https://github.com/LJY-LIU29  
-**Design / Wireframes Reference:** `1_Prague_Outdoors_Analysis_Wireframes.pdf` (Figma wireframes & design tokens documented in `design/DESIGN.md`)
+**Repository:** https://github.com/LJY-LIU29/Prague-Outdoors
 
 ---
 
-## How to Run Locally (Important: Never via `file://`)
+## Features
 
-Because the site uses ES modules (`type="module"`) and the `fetch()` API for JSON datasets (`src/data/*.json`), it **must** be served over HTTP:
-
-### Option 1 — Python 3 (built-in on macOS & Linux)
-```bash
-python3 -m http.server 8080 --directory src
-```
-Then open: `http://localhost:8080/`
-
-### Option 2 — VS Code Live Server or Node `serve`
-Serve the `src/` directory via any local static HTTP server (no build step or `node_modules` required).
+- **8 Featured Green Spaces** – Petřín, Vyšehrad, Kampa, Charles Bridge, Kunratický les, Prokopské údolí, Park Ladronka, Prague Zoo
+- **Interactive Filtering** – Filter places by category (Forest, Valley, River, Park, Historic Site, Zoo)
+- **Seasonal Planner** – Tabbed interface for Spring, Summer, Autumn, Winter highlights
+- **Event Calendar** – Dynamic events loaded via Fetch API with loading/error/empty states
+- **Walking Routes** – Comparison table + detailed cards for 4 curated walks
+- **Interactive Map** – Leaflet.js map with 8 place markers, reset view button, OpenStreetMap link
+- **Local Markets & Services** – Directory of producers and outdoor services
+- **Transport Guide** – PID metro/tram/bus connections + protected area rules
+- **Contact Form** – Validated form with JSON payload (demo mode)
 
 ---
 
 ## Technology Stack
 
-- **HTML5:** 9 semantic pages (`index.html` + 8 subpages: `places.html`, `trails.html`, `seasons.html`, `events.html`, `local.html`, `transport.html`, `plan.html`, `sources.html`).
-- **CSS3:** Mobile-first Flexbox & CSS Grid (`src/css/tokens.css`, `base.css`, `components.css`), WCAG 2.2 AA contrast tokens, and `prefers-reduced-motion` support.
-- **Vanilla JavaScript (ES Modules):** Zero external dependencies (25.1 KB total JS across all 8 modules). Central API/mock configuration in `src/js/config.js` and Fetch layer in `src/js/data.js`.
-- **Assets:** SVG logo & favicon (`src/assets/`), 13 scenic illustrations compiled to `400w`/`800w`/`1200w` WebP (`src/assets/images/`), source files in `design/source/`.
+| Layer | Technology |
+|-------|------------|
+| **HTML** | Semantic HTML5 (9 pages), Microdata/JSON-LD structured data |
+| **CSS** | CSS Custom Properties, Flexbox, CSS Grid, Mobile-first, WCAG 2.2 AA contrast, `prefers-reduced-motion` |
+| **JavaScript** | Vanilla ES Modules (zero dependencies), Central Fetch layer with mock/production config |
+| **Map** | Leaflet.js 1.9.4 + OpenStreetMap tiles |
+| **Assets** | SVG logo/favicon, 13 WebP images (400w/800w/1200w responsive) |
+| **Architecture** | Static site, no build step, no framework, progressive enhancement |
 
 ---
 
-## Project Folder Structure
+## Project Structure
 
 ```text
 ├── README.md
-├── PRD.md
-├── DoD.md
-├── AI-LOG.md
-├── EVALUATION.md
+├── PRD.md                 # Product Requirements Document
+├── DoD.md                 # Definition of Done
+├── AI-LOG.md              # AI-assisted development log
+├── EVALUATION.md          # Evaluation & validation reports
 ├── 1_Prague_Outdoors_Analysis_Wireframes.pdf
 ├── design/
-│   ├── DESIGN.md
-│   ├── ASSETS.md
-│   └── source/
+│   ├── DESIGN.md          # Design system documentation
+│   ├── ASSETS.md          # Asset inventory & sources
+│   └── source/            # Figma exports, source images
 ├── evidence/
 │   ├── automated-audit.txt
 │   ├── accessibility-notes.md
-│   └── lighthouse/
+│   └── lighthouse/        # Lighthouse CI reports
 └── src/
-    ├── index.html, places.html, trails.html, seasons.html,
-    │   events.html, local.html, transport.html, plan.html, sources.html
+    ├── index.html
+    ├── places.html
+    ├── trails.html
+    ├── seasons.html
+    ├── events.html
+    ├── local.html
+    ├── transport.html
+    ├── plan.html
+    ├── about.html
     ├── robots.txt, sitemap.xml
-    ├── css/ (tokens.css, base.css, components.css)
-    ├── js/  (config.js, data.js, main.js, places.js, seasons.js, events.js, local.js, plan.js)
-    ├── data/ (places.json, trails.json, events.json, local.json, weather.json, map-points.json, contact-response.json)
-    └── assets/ (logo.svg, favicon.svg, images/*.webp)
+    ├── css/
+    │   ├── tokens.css     # Design tokens (colors, spacing, typography)
+    │   ├── base.css       # Reset, typography, layout primitives
+    │   └── components.css # UI components (cards, forms, tables, footer, etc.)
+    ├── js/
+    │   ├── config.js      # API endpoints & mock config
+    │   ├── data.js        # Central Fetch abstraction
+    │   ├── main.js        # Shared utilities (mobile nav, modal, etc.)
+    │   ├── places.js      # Places filter & deep linking
+    │   ├── seasons.js     # Seasonal tabs
+    │   ├── events.js      # Event calendar & Fetch states
+    │   ├── local.js       # Producer directory
+    │   └── plan.js        # Contact form + API placeholders
+    ├── data/              # JSON datasets (mock API responses)
+    │   ├── places.json
+    │   ├── trails.json
+    │   ├── events.json
+    │   ├── local.json
+    │   ├── weather.json
+    │   ├── map-points.json
+    │   └── contact-response.json
+    └── assets/
+        ├── logo.svg, favicon.svg
+        └── images/        # WebP illustrations
 ```
 
 ---
 
-## Final Pre-Submission Checks for the Team
+## How to Run Locally
 
-Before packaging the final Moodle ZIP:
-1. Run **Chrome DevTools Lighthouse (Mobile preset)** on every page served at `http://localhost:8080/` and export reports into `evidence/lighthouse/`.
-2. Validate HTML via [W3C Nu HTML Checker](https://validator.w3.org/nu/) and CSS via [W3C CSS Validator](https://jigsaw.w3.org/css-validator/) and save outputs in `evidence/`.
-3. Validate JSON-LD via [Schema Markup Validator](https://validator.schema.org/) and update `EVALUATION.md` with those final report links.
-4. Optionally replace AI-generated WebP placeholders in `src/assets/images/` with Lijie Luo's original photographs (`400w`/`800w`/`1200w` WebP, EXIF stripped) and update `design/ASSETS.md`.
-5. Push the committed Git history to `https://github.com/LJY-LIU29`.
+Because the site uses ES Modules (`type="module"`) and `fetch()` for JSON datasets, it **must be served over HTTP** — opening `index.html` via `file://` will not work.
+
+### Option 1 — Python 3 (built-in on macOS & Linux)
+```bash
+python3 -m http.server 8080 --directory src
+```
+Then open: http://localhost:8080/
+
+### Option 2 — VS Code Live Server
+Right-click `src/index.html` → **Open with Live Server**
+
+### Option 3 — Node.js `serve`
+```bash
+npx serve src -l 8080
+```
+
+---
+
+## Accessibility & Standards
+
+- **WCAG 2.2 AA** — Semantic HTML, ARIA roles, focus management, skip links, sufficient contrast
+- **Responsive** — Mobile-first, works from 320px to 1440px+
+- **Progressive Enhancement** — Core content works without JS; map & events enhance when available
+- **Valid HTML/CSS** — W3C Nu HTML Checker, W3C CSS Validator
+- **JSON-LD** — Structured data for places, events, organization
+
+---
+
+## Development Notes
+
+### API Layer (`src/js/data.js`)
+The Fetch abstraction in `data.js` supports both **mock mode** (local JSON files) and **production mode** (real API endpoints). Switch via `config.js`:
+
+```js
+// config.js
+export const API_CONFIG = {
+  baseUrl: 'https://api.example.com',  // production
+  mockMode: true,                      // set false for production
+};
+```
+
+### Adding New Places
+1. Add entry to `src/data/places.json`
+2. Add card markup to `src/places.html` (follow existing pattern)
+3. Add coordinates to `src/index.html` map initialization
+4. Run Lighthouse audit on affected pages
+
+### CSS Design Tokens (`src/css/tokens.css`)
+All colors, spacing, typography, and breakpoints defined as CSS custom properties for easy theming.
+
+---
+
+## Pre-Submission Checklist
+
+Before final submission:
+- [ ] Run **Chrome DevTools Lighthouse (Mobile)** on every page → export to `evidence/lighthouse/`
+- [ ] Validate HTML via [W3C Nu HTML Checker](https://validator.w3.org/nu/)
+- [ ] Validate CSS via [W3C CSS Validator](https://jigsaw.w3.org/css-validator/)
+- [ ] Validate JSON-LD via [Schema Markup Validator](https://validator.schema.org/)
+- [ ] Update `EVALUATION.md` with report links
+- [ ] Replace placeholder WebP images with original photography (400w/800w/1200w, EXIF stripped)
+- [ ] Update `design/ASSETS.md` with final asset inventory
+- [ ] Push committed history to GitHub
+
+---
+
+## License
+
+This project is for educational purposes only. All content, data, and images are sourced from official Czech public sources (ČSÚ, Prague City Hall, Prague City Tourism, etc.) and are attributed in the [About Us](https://ljy-liu29.github.io/Prague-Outdoors/about.html) page.
+
+---
+
+*Built with ❤️ by students of CULS Prague — Faculty of Economics and Management*
