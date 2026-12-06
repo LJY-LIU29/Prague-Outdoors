@@ -896,3 +896,31 @@ dialog.place-dialog dd {
 #prague-map .map-tooltip {
   display: none;
 }
+
+/* Custom marker styles for Leaflet map */
+.prague-marker-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.prague-marker-icon:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.prague-marker {
+  cursor: pointer;
+  background: transparent !important;
+  border: none !important;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.leaflet-marker-icon.prague-marker {
+  background: transparent !important;
+  border: none !important;
+}
