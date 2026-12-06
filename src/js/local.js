@@ -23,7 +23,7 @@ function initLocalDirectory() {
       }
 
       statusEl.className = "live-status";
-      statusEl.textContent = `${items.length} local markets and outdoor services loaded from JSON.`;
+      statusEl.textContent = `${items.length} local markets and outdoor services loaded.`;
 
       const frag = document.createDocumentFragment();
       items.forEach((item) => {
