@@ -169,6 +169,14 @@ function initPlaceModal() {
       });
 
       console.log("Leaflet map initialized with", Object.keys(placeCoords).length, "markers");
+
+      // Reset map view button
+      const resetBtn = document.getElementById("map-reset-btn");
+      if (resetBtn && leafletMap) {
+        resetBtn.addEventListener("click", () => {
+          leafletMap.setView([50.0755, 14.4378], 12);
+        });
+      }
     } catch (err) {
       console.error("Failed to initialize Leaflet map:", err);
     }
