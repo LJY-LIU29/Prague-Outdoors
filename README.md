@@ -69,41 +69,40 @@
 │   ├── automated-audit.txt
 │   ├── accessibility-notes.md
 │   └── lighthouse/        # Lighthouse CI reports
-└── src/
-    ├── index.html
-    ├── places.html
-    ├── trails.html
-    ├── seasons.html
-    ├── events.html
-    ├── local.html
-    ├── transport.html
-    ├── plan.html
-    ├── about.html
-    ├── robots.txt, sitemap.xml
-    ├── css/
-    │   ├── tokens.css     # Design tokens (colors, spacing, typography)
-    │   ├── base.css       # Reset, typography, layout primitives
-    │   └── components.css # UI components (cards, forms, tables, footer, etc.)
-    ├── js/
-    │   ├── config.js      # API endpoints & mock config
-    │   ├── data.js        # Central Fetch abstraction
-    │   ├── main.js        # Shared utilities (mobile nav, modal, etc.)
-    │   ├── places.js      # Places filter & deep linking
-    │   ├── seasons.js     # Seasonal tabs
-    │   ├── events.js      # Event calendar & Fetch states
-    │   ├── local.js       # Producer directory
-    │   └── plan.js        # Contact form + API placeholders
-    ├── data/              # JSON datasets (mock API responses)
-    │   ├── places.json
-    │   ├── trails.json
-    │   ├── events.json
-    │   ├── local.json
-    │   ├── weather.json
-    │   ├── map-points.json
-    │   └── contact-response.json
-    └── assets/
-        ├── logo.svg, favicon.svg
-        └── images/        # WebP illustrations
+├── index.html
+├── places.html
+├── trails.html
+├── seasons.html
+├── events.html
+├── local.html
+├── transport.html
+├── plan.html
+├── about.html
+├── robots.txt, sitemap.xml
+├── css/
+│   ├── tokens.css     # Design tokens (colors, spacing, typography)
+│   ├── base.css       # Reset, typography, layout primitives
+│   └── components.css # UI components (cards, forms, tables, footer, etc.)
+├── js/
+│   ├── config.js      # API endpoints & mock config
+│   ├── data.js        # Central Fetch abstraction
+│   ├── main.js        # Shared utilities (mobile nav, modal, etc.)
+│   ├── places.js      # Places filter & deep linking
+│   ├── seasons.js     # Seasonal tabs
+│   ├── events.js      # Event calendar & Fetch states
+│   ├── local.js       # Producer directory
+│   └── plan.js        # Contact form + API placeholders
+├── data/              # JSON datasets (mock API responses)
+│   ├── places.json
+│   ├── trails.json
+│   ├── events.json
+│   ├── local.json
+│   ├── weather.json
+│   ├── map-points.json
+│   └── contact-response.json
+└── assets/
+    ├── logo.svg, favicon.svg
+    └── images/        # WebP illustrations
 ```
 
 ---
@@ -114,16 +113,16 @@ Because the site uses ES Modules (`type="module"`) and `fetch()` for JSON datase
 
 ### Option 1 — Python 3 (built-in on macOS & Linux)
 ```bash
-python3 -m http.server 8080 --directory src
+python3 -m http.server 8080
 ```
 Then open: http://localhost:8080/
 
 ### Option 2 — VS Code Live Server
-Right-click `src/index.html` → **Open with Live Server**
+Right-click `index.html` → **Open with Live Server**
 
 ### Option 3 — Node.js `serve`
 ```bash
-npx serve src -l 8080
+npx serve -l 8080
 ```
 
 ---
@@ -140,7 +139,7 @@ npx serve src -l 8080
 
 ## Development Notes
 
-### API Layer (`src/js/data.js`)
+### API Layer (`js/data.js`)
 The Fetch abstraction in `data.js` supports both **mock mode** (local JSON files) and **production mode** (real API endpoints). Switch via `config.js`:
 
 ```js
@@ -152,12 +151,12 @@ export const API_CONFIG = {
 ```
 
 ### Adding New Places
-1. Add entry to `src/data/places.json`
-2. Add card markup to `src/places.html` (follow existing pattern)
-3. Add coordinates to `src/index.html` map initialization
+1. Add entry to `data/places.json`
+2. Add card markup to `places.html` (follow existing pattern)
+3. Add coordinates to `index.html` map initialization
 4. Run Lighthouse audit on affected pages
 
-### CSS Design Tokens (`src/css/tokens.css`)
+### CSS Design Tokens (`css/tokens.css`)
 All colors, spacing, typography, and breakpoints defined as CSS custom properties for easy theming.
 
 ---
