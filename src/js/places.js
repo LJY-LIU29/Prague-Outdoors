@@ -27,8 +27,8 @@ function initPlacesPage() {
   function applyFilter(selectedType) {
     let visibleCount = 0;
     cards.forEach((card) => {
-      const cardType = card.getAttribute("data-category");
-      const matches = selectedType === "all" || cardType === selectedType;
+      const cardCategories = card.getAttribute("data-category").split(/\s+/);
+      const matches = selectedType === "all" || cardCategories.includes(selectedType);
       card.hidden = !matches;
       if (matches) {
         visibleCount += 1;
@@ -53,13 +53,19 @@ function initPlacesPage() {
       // Check if hash matches a place ID
       const targetCard = document.getElementById(hash);
       if (targetCard && targetCard.hasAttribute("data-place-card")) {
-        const category = targetCard.getAttribute("data-category");
-        // Check the corresponding radio button
-        const radio = document.querySelector(`input[name="place-type"][value="${category}"]`);
-        if (radio) {
-          radio.checked = true;
-          applyFilter(category);
-          // Scroll to the card
+        const categories = targetCard.getAttribute("data-category").split(/\s+/);
+        // Check the first matching radio button
+        let matched = false;
+        for (const cat of categories) {
+          const radio = document.querySelector(`input[name="place-type"][value="${cat}"]`);
+          if (radio) {
+            radio.checked = true;
+            applyFilter(cat);
+            matched = true;
+            break;
+          }
+        }
+        if (matched) {
           targetCard.scrollIntoView({ behavior: "smooth", block: "start" });
           return;
         }
