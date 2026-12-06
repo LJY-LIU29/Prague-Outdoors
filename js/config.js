@@ -8,13 +8,13 @@ export const APP_CONFIG = Object.freeze({
   REQUEST_TIMEOUT_MS: 5000,
   SITE_BASE_URL: "https://prague-outdoors.example",
   ENDPOINTS: Object.freeze({
-    places: "./data/places.json",
-    trails: "./data/trails.json",
-    events: "./data/events.json",
-    local: "./data/local.json",
-    weather: "./data/weather.json",
-    mapPoints: "./data/map-points.json",
-    contactSubmit: "./data/contact-response.json"
+    places: "../data/places.json",
+    trails: "../data/trails.json",
+    events: "../data/events.json",
+    local: "../data/local.json",
+    weather: "../data/weather.json",
+    mapPoints: "../data/map-points.json",
+    contactSubmit: "../data/contact-response.json"
   }),
   THIRD_PARTY_PLACEHOLDERS: Object.freeze({
     weatherProvider: "Open-Meteo / Czech Hydrometeorological Institute (next semester)",
