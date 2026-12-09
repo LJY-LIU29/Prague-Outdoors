@@ -1,5 +1,136 @@
 /* Reusable UI components — Flexbox & CSS Grid layouts */
 
+/* Student Project Notice Banner */
+.student-notice {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--color-notice-bg);
+  color: var(--color-notice-text);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  margin: 0 auto var(--space-3);
+  border: 1px solid var(--color-border);
+  max-width: 100%;
+  width: fit-content;
+}
+
+.notice-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--color-notice-text);
+}
+
+.notice-text {
+  white-space: nowrap;
+}
+
+@media (max-width: 48rem) {
+  .student-notice {
+    font-size: var(--text-xs);
+    padding: var(--space-1) var(--space-2);
+  }
+  .notice-text {
+    white-space: normal;
+  }
+}
+
+/* Authors Section */
+.authors-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.author-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  text-align: center;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.author-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.author-avatar {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--space-3);
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-on-primary);
+}
+
+.author-avatar svg {
+  width: 40px;
+  height: 40px;
+}
+
+.author-card h3 {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.author-id {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.author-id a {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.author-id a:hover {
+  text-decoration: underline;
+}
+
+.author-role {
+  margin: 0;
+  font-size: var(--text-base);
+  font-weight: 500;
+  color: var(--color-primary);
+}
+
+.authors-affiliation {
+  margin-top: var(--space-4);
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.section-lead {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-3);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+@media (min-width: 48rem) {
+  .authors-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 /* Buttons */
 .btn-group {
   display: flex;
