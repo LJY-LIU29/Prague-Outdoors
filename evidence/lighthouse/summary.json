@@ -1,0 +1,71 @@
+{
+  "thresholds": {
+    "performance": 90,
+    "lcp": 2.5,
+    "cls": 0.1,
+    "tbt": 200
+  },
+  "results": {
+    "about.html": {
+      "performance": 100,
+      "lcp": 1.2427139999999999,
+      "cls": 0,
+      "tbt": 0
+    },
+    "events.html": {
+      "performance": 100,
+      "lcp": 1.249938,
+      "cls": 0,
+      "tbt": 0
+    },
+    "index.html": {
+      "performance": 100,
+      "lcp": 1.3962070000000002,
+      "cls": 0,
+      "tbt": 20.423999999999978
+    },
+    "local.html": {
+      "performance": 100,
+      "lcp": 1.248021,
+      "cls": 0,
+      "tbt": 0
+    },
+    "places.html": {
+      "performance": 100,
+      "lcp": 1.232754,
+      "cls": 0,
+      "tbt": 0
+    },
+    "plan.html": {
+      "performance": 100,
+      "lcp": 1.246963,
+      "cls": 0,
+      "tbt": 0
+    },
+    "seasons.html": {
+      "performance": 100,
+      "lcp": 1.2423279999999999,
+      "cls": 0,
+      "tbt": 0
+    },
+    "sources.html": {
+      "performance": 100,
+      "lcp": 1.285887,
+      "cls": 0,
+      "tbt": 0
+    },
+    "trails.html": {
+      "performance": 100,
+      "lcp": 1.262237,
+      "cls": 0,
+      "tbt": 0
+    },
+    "transport.html": {
+      "performance": 100,
+      "lcp": 1.2994359999999998,
+      "cls": 0,
+      "tbt": 0
+    }
+  },
+  "all_passed": true
+}

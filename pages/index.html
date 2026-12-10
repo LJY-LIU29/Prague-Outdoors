@@ -15,8 +15,8 @@
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
-  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin>
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -67,6 +67,7 @@
           <li><a class="nav-link" href="local.html">Local</a></li>
           <li><a class="nav-link" href="transport.html">Transport</a></li>
           <li><a class="nav-link" href="plan.html">Plan visit</a></li>
+          <li><a class="nav-link" href="sources.html">Sources</a></li>
           <li><a class="nav-link" href="about.html">About Us</a></li>
         </ul>
       </nav>
@@ -272,7 +273,7 @@
           </article>
         </div>
 
-        <p style="margin-top: 1.5rem;">
+        <p class="cta-link">
           <a class="btn btn-primary" href="places.html">See all 8 places</a>
         </p>
       </div>
@@ -290,11 +291,11 @@
         <dl>
           <dt><strong>District &amp; Scale</strong></dt>
           <dd id="dialog-district"></dd>
-          <dt style="margin-top: 0.75rem;"><strong>Public Transport (Metro, Tram, Bus)</strong></dt>
+          <dt class="dt-spaced"><strong>Public Transport (Metro, Tram, Bus)</strong></dt>
           <dd id="dialog-transport"></dd>
-          <dt style="margin-top: 0.75rem;"><strong>Highlights</strong></dt>
+          <dt class="dt-spaced"><strong>Highlights</strong></dt>
           <dd id="dialog-highlights"></dd>
-          <dt style="margin-top: 0.75rem;"><strong>Best Season</strong></dt>
+          <dt class="dt-spaced"><strong>Best Season</strong></dt>
           <dd id="dialog-season"></dd>
         </dl>
       </div>
@@ -302,8 +303,6 @@
         <a class="btn btn-primary" href="plan.html">Plan your visit</a>
       </div>
     </dialog>
-
-        </section>
 
     <!-- All You Need to Know Section -->
     <section class="section section-alt" aria-labelledby="heading-essentials">
@@ -374,13 +373,13 @@
     <section class="section section-alt" aria-labelledby="heading-map">
       <div class="container">
         <h2 id="heading-map">Explore Prague's Green Spaces</h2>
-        <div class="map-container" id="prague-map" style="height: 500px; background: #e8f5e9; border: 2px solid var(--color-primary);"></div>
-        <div class="map-controls" style="margin-top: var(--space-3); display: flex; gap: var(--space-2); flex-wrap: wrap; align-items: center;">
+        <div class="map-container" id="prague-map"></div>
+        <div class="map-controls">
           <button id="map-reset-btn" class="btn btn-secondary" type="button" aria-label="Reset map view to show all places">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M21 12a9 9 0 1 1-9 9 9.75 9.75 0 0 1 6.74-2.74L21 16"/></svg>
             Reset View
           </button>
-          <a href="https://www.openstreetmap.org/#map=12/50.0755/14.4378" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="text-decoration: none;">
+          <a href="https://www.openstreetmap.org/#map=12/50.0755/14.4378" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-outline-link">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             View on OpenStreetMap
           </a>
@@ -404,7 +403,7 @@
             </div>
             <h3>Liu Jingyi</h3>
             <p class="author-id">GitHub: <a href="https://github.com/LJY-LIU29" target="_blank" rel="noopener noreferrer">LJY-LIU29</a></p>
-            <p class="author-role">Project Lead & Developer</p>
+            <p class="author-role">Project Lead &amp; Developer</p>
           </article>
           <article class="author-card">
             <div class="author-avatar" aria-hidden="true">
@@ -414,7 +413,7 @@
               </svg>
             </div>
             <h3>Lijie Luo</h3>
-            <p class="author-role">Co-developer & Content Researcher</p>
+            <p class="author-role">Co-developer &amp; Content Researcher</p>
           </article>
           <article class="author-card">
             <div class="author-avatar" aria-hidden="true">
@@ -424,7 +423,7 @@
               </svg>
             </div>
             <h3>Zongyuan Chi</h3>
-            <p class="author-role">Co-developer & UI/UX Designer</p>
+            <p class="author-role">Co-developer &amp; UI/UX Designer</p>
           </article>
         </div>
         <p class="authors-affiliation">Faculty of Economics and Management, Czech University of Life Sciences Prague</p>
@@ -460,11 +459,12 @@
         </div>
       </div>
       <!-- White line separator -->
-      <hr class="footer-divider" />
+      <hr class="footer-divider">
       <!-- Part B: Bottom of footer -->
       <div class="footer-bottom">
         <p class="footer-github">Project GitHub profile: <a href="https://github.com/LJY-LIU29/Prague-Outdoors" rel="noopener noreferrer">github.com/LJY-LIU29/Prague-Outdoors</a></p>
         <p class="footer-student">Student project of subject "Internet Technologies - Client Side" — Czech University of Life Sciences Prague (Winter Semester 2026/27)</p>
+        <p class="footer-authors">Authors: Liu Jingyi (LJY-LIU29), Lijie Luo, Zongyuan Chi</p>
       </div>
     </div>
   </footer>

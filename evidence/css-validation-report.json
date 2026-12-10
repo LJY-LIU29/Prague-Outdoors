@@ -1,0 +1,350 @@
+[
+  {
+    "file": "base.css",
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      {
+        "source": "file://localhost/TextArea",
+        "line": 10,
+        "message": "\u201c-webkit-text-size-adjust\u201d is a vendor extension",
+        "type": "vendor-extension",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 15,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 16,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 45,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 47,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 52,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 55,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 59,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 61,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 66,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 79,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 92,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 104,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 106,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 113,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 115,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 126,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 134,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 135,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 141,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 160,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 165,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 169,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 170,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 189,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 192,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 200,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 220,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 224,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 229,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 230,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 235,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 236,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 246,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 252,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 260,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 265,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 271,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 277,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 283,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 293,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 303,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 304,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 305,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 317,
+        "message": "The property \u201cclip\u201d is deprecated",
+        "type": "deprecatedproperty",
+        "level": 0
+      },
+      {
+        "source": "file://localhost/TextArea",
+        "line": 327,
+        "message": "Due to their dynamic nature, CSS variables are currently not statically checked",
+        "type": "css-variable",
+        "level": 0
+      }
+    ],
+    "error_count": 0,
+    "warning_count": 46
+  },
+  {
+    "file": "components.css",
+    "valid": false,
+    "error": "HTTP Error 520: <none>",
+    "errors": [],
+    "warnings": [],
+    "error_count": 0,
+    "warning_count": 0
+  },
+  {
+    "file": "tokens.css",
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "error_count": 0,
+    "warning_count": 0
+  }
+]

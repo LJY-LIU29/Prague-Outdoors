@@ -131,6 +131,12 @@
   }
 }
 
+/* CTA Link */
+.cta-link {
+  margin-top: var(--space-4);
+  text-align: center;
+}
+
 /* Buttons */
 .btn-group {
   display: flex;
@@ -185,6 +191,10 @@
 .btn-outline:hover {
   background-color: var(--color-primary);
   color: var(--color-on-primary);
+}
+
+.btn-outline-link {
+  text-decoration: none;
 }
 
 /* Hero */
@@ -382,7 +392,8 @@
 }
 
 /* Responsive Scroll-Safe Data Table (DoD-16) */
-.table-wrap {
+.table-wrap,
+section.table-wrap {
   width: 100%;
   overflow-x: auto;
   border: 1px solid var(--color-border);
@@ -617,6 +628,10 @@ dialog.place-dialog dl {
   gap: var(--space-3) var(--space-4);
 }
 
+.dt-spaced {
+  margin-top: 0.75rem;
+}
+
 dialog.place-dialog dt {
   font-weight: 600;
   color: var(--color-text-muted);
@@ -677,6 +692,11 @@ dialog.place-dialog dd {
   display: block;
   font-weight: 700;
   margin-bottom: var(--space-1);
+}
+
+.form-control--compact {
+  width: auto;
+  min-width: 11rem;
 }
 
 .form-control {
@@ -911,6 +931,13 @@ dialog.place-dialog dd {
 }
 
 /* Single white line separator between Part A and Part B */
+.event-cta {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-alt);
+  text-align: center;
+}
+
 .footer-divider {
   border: none;
   border-top: 1px solid #ffffff;
@@ -1018,6 +1045,23 @@ dialog.place-dialog dd {
   .footer-nav-list {
     grid-template-columns: 1fr;
   }
+}
+
+/* Map Container (Leaflet) */
+.map-container {
+  height: 500px;
+  background: #e8f5e9;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.map-controls {
+  margin-top: var(--space-3);
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 /* Ensure map container doesn't have the old SVG styles */
