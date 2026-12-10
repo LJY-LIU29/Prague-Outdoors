@@ -6,10 +6,43 @@
 
 ---
 
+## 📄 Documentation
+
+**Technical Documentation (Parts 2 & 3):** [`3_Prague_Outdoors_Documentation.pdf`](3_Prague_Outdoors_Documentation.pdf) — 25-page project realisation and technical documentation covering:
+- Project overview, regional scope (LAU CZ0100), target groups
+- Functional & non-functional requirements (8 modules)
+- System design: 10 pages, design tokens, WebP pipeline, data layer
+- Development increments (7 increments), team responsibilities, AI collaboration
+- Testing protocol: **100/100 Lighthouse Performance** on all 10 pages, LCP 1.23–1.40s, CLS 0.00
+- WCAG 2.2 AA contrast verification (15/15 pairs, min 6.18:1)
+- W3C CSS Validator: 0 errors across 3 stylesheets
+- Course requirements coverage mapping (A1–K3)
+- Next semester backend integration plan
+
+**Part 1 Analysis & Wireframes:** [`1_Prague_Outdoors_Analysis_Wireframes.pdf`](1_Prague_Outdoors_Analysis_Wireframes.pdf) — Card sorting, sitemap, navigation storyboard, use-case diagrams, wireframes
+
+---
+
 ## Live Demo
 
 🌐 **Production:** https://ljy-liu29.github.io/Prague-Outdoors/  
 🔧 **Local Development:** See [Run it step by step](#run-it-step-by-step)
+
+---
+
+## 📊 Performance Highlights (from Documentation)
+
+| Metric | Target | Achieved (Lab) | Evidence |
+|--------|--------|----------------|----------|
+| Lighthouse Performance | ≥ 90 | **100** (all 10 pages) | `evidence/lighthouse/summary.json` |
+| Largest Contentful Paint | ≤ 2.5 s | **1.23–1.40 s** | `evidence/lighthouse/*.html` |
+| Cumulative Layout Shift | ≤ 0.1 | **0.00** | `evidence/lighthouse/*.html` |
+| Total Blocking Time | ≤ 200 ms | **0–20.4 ms** | `evidence/lighthouse/*.html` |
+| WCAG 2.2 AA Contrast | ≥ 4.5:1 | **6.18:1 – 16.35:1** (15/15 pairs) | `evidence/automated-audit.txt` |
+| W3C CSS Validation | 0 errors | **0 errors** (3 files) | `evidence/css-validation-report.json` |
+| Broken Links | 0 | **0** | `evidence/automated-audit.txt` |
+
+> **Note:** Performance measurements are local lab results under simulated mobile throttling (not real-user field data).
 
 ---
 
@@ -75,7 +108,8 @@
 ├── DoD.md                 # Definition of Done
 ├── AI-LOG.md              # AI-assisted development log
 ├── EVALUATION.md          # Evaluation & validation reports
-├── 1_Prague_Outdoors_Analysis_Wireframes.pdf
+├── 1_Prague_Outdoors_Analysis_Wireframes.pdf   # Part 1: Analysis & wireframes
+├── 3_Prague_Outdoors_Documentation.pdf         # Part 2 & 3: Technical documentation
 ├── .gitignore
 ├── robots.txt
 ├── pages/                 # All HTML pages
@@ -191,6 +225,26 @@ Navigate through all 9 pages:
 
 ---
 
+## 📋 Course Requirements Coverage (A1–K3)
+
+The project satisfies all course requirements for *Internet Technologies – Client Side* (Winter 2026/27). Full mapping in [`3_Prague_Outdoors_Documentation.pdf`](3_Prague_Outdoors_Documentation.pdf) Table 4-5 and `EVALUATION.md`:
+
+| Group | Requirement | Implementation |
+|-------|-------------|----------------|
+| **A1–A6** | PRD, DoD, increments, AI log, explainability | `PRD.md`, `DoD.md`, `AI-LOG.md`; plain HTML/CSS/JS |
+| **B1–B4** | ≥ 8 subpages, shared nav, form, data list, widgets | **10 pages** in `pages/`; Leaflet 1.9.4 + SRI; `<dialog>`, APG tabs, `<details>`, radio filter |
+| **C1–C4** | Wireframes, DESIGN.md contrast, SVG/WebP, ASSETS.md | Follows Part 1 PDF; **15 contrast pairs ≥ 4.5:1**; SVG logo/favicon; **40 WebP files** |
+| **D1–D3** | Mobile-first breakpoints, no overflow, Flexbox & Grid | `css/base.css` & `css/components.css` (48rem/64rem); `.table-wrap` |
+| **E1–E4** | WCAG 2.2 AA, semantic HTML + ARIA, contrast, reduced motion | Landmarks, skip link, `:focus-visible`, `prefers-reduced-motion`, min **6.18:1** |
+| **F1–F3** | W3C valid HTML/CSS, clean folders + README, no secrets | **0 CSS errors**; `README.md`; no API keys, no EXIF GPS, no `node_modules` |
+| **G1–G5** | Lighthouse ≥ 90, LCP/CLS/TBT, WebP, small JS, lab note | **100/100** Performance on all 10 pages; LCP **1.23–1.40 s**; CLS **0.00** |
+| **H1–H4** | JSON data, Fetch module, UI states, central config, JSON form | **7 JSON files**; `js/data.js` & `js/config.js`; loading/error/empty states |
+| **I1–I4** | Unique titles/descriptions, 1 `<h1>`, canonical/OG, sitemap, JSON-LD | `evidence/automated-audit.txt` (10/10), `robots.txt`, `public/sitemap.xml` |
+| **J1–J4** | Cross-browser, authors on 1st page, teaching notice, GitHub link | Authors on `index.html`; teaching notice in every header; GitHub link in README |
+| **K1–K3** | EVALUATION.md with evidence & reflection; ZIP ready | `EVALUATION.md`, `evidence/` (Lighthouse, validators, checklists), no `node_modules` |
+
+---
+
 ## Deployment
 
 ### GitHub Pages (Automatic)
@@ -204,6 +258,19 @@ The site is configured for GitHub Pages deployment from the `main` branch. After
 
 ### Other Static Hosts
 Works on any static host: Netlify, Vercel, Cloudflare Pages, Firebase Hosting, etc. Just set the **publish directory** to the project root.
+
+---
+
+## 🚀 Next Semester Plan (Backend Integration)
+
+Per the technical documentation, the codebase is prepared for backend integration:
+
+1. **Contact Form → Real Backend** — Change `USE_MOCK_DATA` to `false` in `js/config.js` and point `contactSubmit` to your backend endpoint (POST JSON).
+2. **Live Weather API** — Connect `plan.html` weather preview to a forecast API (e.g., Open-Meteo, ČHMÚ) via `fetchResource("weather")`.
+3. **Live Events & Trail Data** — Load events, local producers, and map markers from backend JSON endpoints into `events.html`, `local.html`, and the home page map.
+4. **Producer/Event Submissions** — Extend the validated form on `plan.html` to submit new listings to the backend.
+
+All Fetch calls route through `js/data.js` with centralized config in `js/config.js` — only endpoints need updating.
 
 ---
 
